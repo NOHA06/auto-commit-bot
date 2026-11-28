@@ -60,6 +60,16 @@
       "icon": "☁️",
       "date": "2026-11-27",
       "publishedAt": "2026-11-27T17:39:42.551Z"
+    },
+    {
+      "topic": "Microservices",
+      "title": "Microservices",
+      "extract": "En informatique, les microservices sont des services logiciels. L’architecture en microservices est une variante du style architectural orienté services (SOA), qui structure une application comme un ensemble de services faiblement couplés. Les microservices, indépendants les uns des autres, communiquent entre eux à l’aide d’API indépendantes du langage de programmation.",
+      "url": "https://fr.wikipedia.org/wiki/Microservices",
+      "category": "Architecture logicielle",
+      "icon": "🏗️",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T16:23:55.758Z"
     }
   ]
 }
