@@ -70,6 +70,16 @@
       "icon": "🏗️",
       "date": "2026-11-28",
       "publishedAt": "2026-11-28T16:23:55.758Z"
+    },
+    {
+      "topic": "Infrastructure_as_code",
+      "title": "Infrastructure as code",
+      "extract": "L'Infrastructure as code (IaC) est un ensemble de mécanismes permettant de gérer, par des fichiers descripteurs ou des scripts (code informatique), une infrastructure (informatique) virtuelle.",
+      "url": "https://fr.wikipedia.org/wiki/Infrastructure_as_code",
+      "category": "Cloud & DevOps",
+      "icon": "☁️",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T16:30:29.547Z"
     }
   ]
 }

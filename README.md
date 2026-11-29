@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-11-28
+  Généré le 2026-11-29
 -->
 
 <div align="center">
@@ -25,17 +25,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>🏗️ Architecture logicielle — Microservices</strong></summary>
+<summary><strong>☁️ Cloud & DevOps — Infrastructure as code</strong></summary>
 
 <br>
 
-> En informatique, les microservices sont des services logiciels. L’architecture en microservices est une variante du style architectural orienté services (SOA), qui structure une application comme un ensemble de services faiblement couplés. Les microservices, indépendants les uns des autres, communiquent entre eux à l’aide d’API indépendantes du langage de programmation.
+> L'Infrastructure as code (IaC) est un ensemble de mécanismes permettant de gérer, par des fichiers descripteurs ou des scripts (code informatique), une infrastructure (informatique) virtuelle.
 
 <br>
 
 <div align="right">
 
-**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Microservices)**
+**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Infrastructure_as_code)**
 
 </div>
 
@@ -49,7 +49,7 @@
 
 | 📚 Notions publiées | 🗂️ Catégories explorées | 💻 Notions disponibles |
 |:---:|:---:|:---:|
-| **7** | **4** | **30** |
+| **8** | **4** | **30** |
 
 </div>
 
@@ -62,19 +62,21 @@ Voici les dix dernières notions ajoutées au dictionnaire.
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
 
-| 1 | 2026-11-28 | 🏗️ Microservices | Architecture logicielle | [Consulter](https://fr.wikipedia.org/wiki/Microservices) |
+| 1 | 2026-11-29 | ☁️ Infrastructure as code | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Infrastructure_as_code) |
 
-| 2 | 2026-11-27 | ☁️ Kubernetes | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Kubernetes) |
+| 2 | 2026-11-28 | 🏗️ Microservices | Architecture logicielle | [Consulter](https://fr.wikipedia.org/wiki/Microservices) |
 
-| 3 | 2026-11-26 | 🤖 Réseau de neurones artificiels | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels) |
+| 3 | 2026-11-27 | ☁️ Kubernetes | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Kubernetes) |
 
-| 4 | 2026-11-25 | 🤖 Réseaux antagonistes génératifs | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seaux_antagonistes_g%C3%A9n%C3%A9ratifs) |
+| 4 | 2026-11-26 | 🤖 Réseau de neurones artificiels | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels) |
 
-| 5 | 2026-11-24 | 🗄️ Base de données vectorielle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_vectorielle) |
+| 5 | 2026-11-25 | 🤖 Réseaux antagonistes génératifs | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seaux_antagonistes_g%C3%A9n%C3%A9ratifs) |
 
-| 6 | 2026-11-23 | 🤖 Apprentissage par renforcement | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement) |
+| 6 | 2026-11-24 | 🗄️ Base de données vectorielle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_vectorielle) |
 
-| 7 | 2026-11-22 | 🤖 Grand modèle de langage | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage) |
+| 7 | 2026-11-23 | 🤖 Apprentissage par renforcement | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement) |
+
+| 8 | 2026-11-22 | 🤖 Grand modèle de langage | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage) |
 
 
 ---
@@ -116,6 +118,6 @@ Son objectif est simple : découvrir régulièrement de nouvelles notions inform
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 28 novembre 2026 à 16:23 (UTC)</sub>
+<sub>Dernière synchronisation : 29 novembre 2026 à 16:30 (UTC)</sub>
 
 </div>
