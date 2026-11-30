@@ -80,6 +80,16 @@
       "icon": "☁️",
       "date": "2026-11-29",
       "publishedAt": "2026-11-29T16:30:29.547Z"
+    },
+    {
+      "topic": "NoSQL",
+      "title": "NoSQL",
+      "extract": "En informatique et en bases de données, NoSQL désigne une famille de systèmes de gestion de base de données (SGBD) qui s'écarte du paradigme classique des bases relationnelles. L'explicitation la plus populaire de l'acronyme est Not only SQL même si cette interprétation peut être discutée.",
+      "url": "https://fr.wikipedia.org/wiki/NoSQL",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T20:30:24.898Z"
     }
   ]
 }
