@@ -90,6 +90,16 @@
       "icon": "🗄️",
       "date": "2026-11-30",
       "publishedAt": "2026-11-30T20:30:24.898Z"
+    },
+    {
+      "topic": "Base_de_données_relationnelle",
+      "title": "Base de données relationnelle",
+      "extract": "En informatique, une base de données relationnelle est une base de données où l'information est organisée dans des tableaux à deux dimensions appelés des relations ou tables, selon le modèle introduit par Edgar F. Codd en 1970. Selon ce modèle relationnel, une base de données consiste en une ou plusieurs relations. Les lignes de ces relations sont appelées des nuplets ou enregistrements. Les colonnes sont appelées des attributs.",
+      "url": "https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T04:59:22.291Z"
     }
   ]
 }
