@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-02
+  Généré le 2026-12-03
 -->
 
 <div align="center">
@@ -25,17 +25,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>🗄️ Data & Bases de données — Base de données relationnelle</strong></summary>
+<summary><strong>🗄️ Data & Bases de données — Lac de données</strong></summary>
 
 <br>
 
-> En informatique, une base de données relationnelle est une base de données où l'information est organisée dans des tableaux à deux dimensions appelés des relations ou tables, selon le modèle introduit par Edgar F. Codd en 1970. Selon ce modèle relationnel, une base de données consiste en une ou plusieurs relations. Les lignes de ces relations sont appelées des nuplets ou enregistrements. Les colonnes sont appelées des attributs.
+> Un lac de données est une méthode de stockage de données massives utilisée par le big data. Ces données sont gardées dans leurs formats originaux ou sont très peu transformées. Le lac de données donne la priorité au stockage rapide et volumineux de données hétérogènes en adoptant une architecture en cluster. Il n'est pas optimisé pour les requêtes SQL comme les SGBD relationnels classiques, et s'écarte des propriétés ACID traditionnelles. On parle depuis 2010 de SGBD NoSQL.
 
 <br>
 
 <div align="right">
 
-**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle)**
+**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es)**
 
 </div>
 
@@ -49,7 +49,7 @@
 
 | 📚 Notions publiées | 🗂️ Catégories explorées | 💻 Notions disponibles |
 |:---:|:---:|:---:|
-| **10** | **4** | **30** |
+| **11** | **4** | **30** |
 
 </div>
 
@@ -62,25 +62,25 @@ Voici les dix dernières notions ajoutées au dictionnaire.
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
 
-| 1 | 2026-12-02 | 🗄️ Base de données relationnelle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle) |
+| 1 | 2026-12-03 | 🗄️ Lac de données | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es) |
 
-| 2 | 2026-11-30 | 🗄️ NoSQL | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/NoSQL) |
+| 2 | 2026-12-02 | 🗄️ Base de données relationnelle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle) |
 
-| 3 | 2026-11-29 | ☁️ Infrastructure as code | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Infrastructure_as_code) |
+| 3 | 2026-11-30 | 🗄️ NoSQL | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/NoSQL) |
 
-| 4 | 2026-11-28 | 🏗️ Microservices | Architecture logicielle | [Consulter](https://fr.wikipedia.org/wiki/Microservices) |
+| 4 | 2026-11-29 | ☁️ Infrastructure as code | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Infrastructure_as_code) |
 
-| 5 | 2026-11-27 | ☁️ Kubernetes | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Kubernetes) |
+| 5 | 2026-11-28 | 🏗️ Microservices | Architecture logicielle | [Consulter](https://fr.wikipedia.org/wiki/Microservices) |
 
-| 6 | 2026-11-26 | 🤖 Réseau de neurones artificiels | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels) |
+| 6 | 2026-11-27 | ☁️ Kubernetes | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Kubernetes) |
 
-| 7 | 2026-11-25 | 🤖 Réseaux antagonistes génératifs | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seaux_antagonistes_g%C3%A9n%C3%A9ratifs) |
+| 7 | 2026-11-26 | 🤖 Réseau de neurones artificiels | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels) |
 
-| 8 | 2026-11-24 | 🗄️ Base de données vectorielle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_vectorielle) |
+| 8 | 2026-11-25 | 🤖 Réseaux antagonistes génératifs | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seaux_antagonistes_g%C3%A9n%C3%A9ratifs) |
 
-| 9 | 2026-11-23 | 🤖 Apprentissage par renforcement | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement) |
+| 9 | 2026-11-24 | 🗄️ Base de données vectorielle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_vectorielle) |
 
-| 10 | 2026-11-22 | 🤖 Grand modèle de langage | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage) |
+| 10 | 2026-11-23 | 🤖 Apprentissage par renforcement | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement) |
 
 
 ---
@@ -122,6 +122,6 @@ Son objectif est simple : découvrir régulièrement de nouvelles notions inform
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 02 décembre 2026 à 04:59 (UTC)</sub>
+<sub>Dernière synchronisation : 03 décembre 2026 à 09:26 (UTC)</sub>
 
 </div>

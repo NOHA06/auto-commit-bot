@@ -100,6 +100,16 @@
       "icon": "🗄️",
       "date": "2026-12-02",
       "publishedAt": "2026-12-02T04:59:22.291Z"
+    },
+    {
+      "topic": "Lac_de_données",
+      "title": "Lac de données",
+      "extract": "Un lac de données est une méthode de stockage de données massives utilisée par le big data. Ces données sont gardées dans leurs formats originaux ou sont très peu transformées. Le lac de données donne la priorité au stockage rapide et volumineux de données hétérogènes en adoptant une architecture en cluster. Il n'est pas optimisé pour les requêtes SQL comme les SGBD relationnels classiques, et s'écarte des propriétés ACID traditionnelles. On parle depuis 2010 de SGBD NoSQL.",
+      "url": "https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T09:26:34.094Z"
     }
   ]
 }
