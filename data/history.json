@@ -110,6 +110,16 @@
       "icon": "🗄️",
       "date": "2026-12-03",
       "publishedAt": "2026-12-03T09:26:34.094Z"
+    },
+    {
+      "topic": "Zero_trust",
+      "title": "Zero trust",
+      "extract": "En cybersécurité, le concept zero trust, ou architecture zero trust, ou accès au réseau zero trust, parfois défini comme sécurité sans périmètre, est un modèle de sécurité informatique appliquée aux systèmes d'informations.",
+      "url": "https://fr.wikipedia.org/wiki/Zero_trust",
+      "category": "Cybersécurité",
+      "icon": "🔐",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T16:25:01.743Z"
     }
   ]
 }
