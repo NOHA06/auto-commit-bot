@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-04
+  Généré le 2026-12-05
 -->
 
 <div align="center">
@@ -25,17 +25,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>🔐 Cybersécurité — Zero trust</strong></summary>
+<summary><strong>🔐 Cybersécurité — Cryptographie asymétrique</strong></summary>
 
 <br>
 
-> En cybersécurité, le concept zero trust, ou architecture zero trust, ou accès au réseau zero trust, parfois défini comme sécurité sans périmètre, est un modèle de sécurité informatique appliquée aux systèmes d'informations.
+> La cryptographie asymétrique, ou cryptographie à clé publique est un domaine relativement récent de la cryptographie. Elle permet d'assurer la confidentialité d'une communication, ou d'authentifier les participants, sans que cela repose sur une donnée secrète partagée entre ceux-ci, contrairement à la cryptographie symétrique qui nécessite ce secret partagé préalable.
 
 <br>
 
 <div align="right">
 
-**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Zero_trust)**
+**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique)**
 
 </div>
 
@@ -49,7 +49,7 @@
 
 | 📚 Notions publiées | 🗂️ Catégories explorées | 💻 Notions disponibles |
 |:---:|:---:|:---:|
-| **12** | **5** | **30** |
+| **13** | **5** | **30** |
 
 </div>
 
@@ -62,25 +62,25 @@ Voici les dix dernières notions ajoutées au dictionnaire.
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
 
-| 1 | 2026-12-04 | 🔐 Zero trust | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Zero_trust) |
+| 1 | 2026-12-05 | 🔐 Cryptographie asymétrique | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique) |
 
-| 2 | 2026-12-03 | 🗄️ Lac de données | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es) |
+| 2 | 2026-12-04 | 🔐 Zero trust | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Zero_trust) |
 
-| 3 | 2026-12-02 | 🗄️ Base de données relationnelle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle) |
+| 3 | 2026-12-03 | 🗄️ Lac de données | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es) |
 
-| 4 | 2026-11-30 | 🗄️ NoSQL | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/NoSQL) |
+| 4 | 2026-12-02 | 🗄️ Base de données relationnelle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle) |
 
-| 5 | 2026-11-29 | ☁️ Infrastructure as code | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Infrastructure_as_code) |
+| 5 | 2026-11-30 | 🗄️ NoSQL | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/NoSQL) |
 
-| 6 | 2026-11-28 | 🏗️ Microservices | Architecture logicielle | [Consulter](https://fr.wikipedia.org/wiki/Microservices) |
+| 6 | 2026-11-29 | ☁️ Infrastructure as code | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Infrastructure_as_code) |
 
-| 7 | 2026-11-27 | ☁️ Kubernetes | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Kubernetes) |
+| 7 | 2026-11-28 | 🏗️ Microservices | Architecture logicielle | [Consulter](https://fr.wikipedia.org/wiki/Microservices) |
 
-| 8 | 2026-11-26 | 🤖 Réseau de neurones artificiels | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels) |
+| 8 | 2026-11-27 | ☁️ Kubernetes | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Kubernetes) |
 
-| 9 | 2026-11-25 | 🤖 Réseaux antagonistes génératifs | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seaux_antagonistes_g%C3%A9n%C3%A9ratifs) |
+| 9 | 2026-11-26 | 🤖 Réseau de neurones artificiels | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels) |
 
-| 10 | 2026-11-24 | 🗄️ Base de données vectorielle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_vectorielle) |
+| 10 | 2026-11-25 | 🤖 Réseaux antagonistes génératifs | Intelligence artificielle | [Consulter](https://fr.wikipedia.org/wiki/R%C3%A9seaux_antagonistes_g%C3%A9n%C3%A9ratifs) |
 
 
 ---
@@ -122,6 +122,6 @@ Son objectif est simple : découvrir régulièrement de nouvelles notions inform
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 04 décembre 2026 à 16:24 (UTC)</sub>
+<sub>Dernière synchronisation : 05 décembre 2026 à 16:35 (UTC)</sub>
 
 </div>

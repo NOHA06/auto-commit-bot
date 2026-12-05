@@ -120,6 +120,16 @@
       "icon": "🔐",
       "date": "2026-12-04",
       "publishedAt": "2026-12-04T16:25:01.743Z"
+    },
+    {
+      "topic": "Cryptographie_asymétrique",
+      "title": "Cryptographie asymétrique",
+      "extract": "La cryptographie asymétrique, ou cryptographie à clé publique est un domaine relativement récent de la cryptographie. Elle permet d'assurer la confidentialité d'une communication, ou d'authentifier les participants, sans que cela repose sur une donnée secrète partagée entre ceux-ci, contrairement à la cryptographie symétrique qui nécessite ce secret partagé préalable.",
+      "url": "https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique",
+      "category": "Cybersécurité",
+      "icon": "🔐",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T16:35:02.553Z"
     }
   ]
 }
