@@ -130,6 +130,16 @@
       "icon": "🔐",
       "date": "2026-12-05",
       "publishedAt": "2026-12-05T16:35:02.553Z"
+    },
+    {
+      "topic": "OAuth",
+      "title": "OAuth",
+      "extract": "OAuth est un protocole libre qui permet d'autoriser un site web, un logiciel ou une application à utiliser l'API sécurisée d'un autre site web pour le compte d'un utilisateur. OAuth n'est pas un protocole d'authentification, mais de « délégation d'autorisation ».",
+      "url": "https://fr.wikipedia.org/wiki/OAuth",
+      "category": "Cybersécurité",
+      "icon": "🔐",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T16:35:35.717Z"
     }
   ]
 }
