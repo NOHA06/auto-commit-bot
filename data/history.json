@@ -140,6 +140,16 @@
       "icon": "🔐",
       "date": "2026-12-06",
       "publishedAt": "2026-12-06T16:35:35.717Z"
+    },
+    {
+      "topic": "Chiffrement_de_bout_en_bout",
+      "title": "Chiffrement de bout en bout",
+      "extract": "Le chiffrement de bout en bout est un système de communication où seules les personnes qui communiquent peuvent lire les messages échangés. En principe, il empêche l'écoute électronique, y compris par les fournisseurs de télécommunications, par les fournisseurs d'accès Internet et même par le fournisseur du service de communication. Avec le chiffrement de bout en bout, personne n'est en mesure d'accéder aux clés cryptographiques nécessaires pour déchiffrer la conversation.",
+      "url": "https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout",
+      "category": "Cybersécurité",
+      "icon": "🔐",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T20:59:51.554Z"
     }
   ]
 }
