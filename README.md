@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-08
+  Généré le 2026-12-09
 -->
 
 <div align="center">
@@ -25,17 +25,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>💻 Développement — Git</strong></summary>
+<summary><strong>☁️ Cloud & DevOps — Intégration continue</strong></summary>
 
 <br>
 
-> Git est un logiciel de gestion de versions décentralisé. C'est un logiciel libre et gratuit, créé en 2005 par Linus Torvalds, auteur du noyau Linux, et distribué selon les termes de la licence publique générale GNU version 2. Git est maintenu par Junio Hamano depuis juillet 2005.
+> L'intégration continue, est un ensemble de pratiques utilisées en génie logiciel consistant à vérifier à chaque modification de code source que le résultat des modifications ne produit pas de régression dans l'application développée. Le concept a pour la première fois été mentionné par Grady Booch et se réfère généralement à la pratique de l'extreme programming. Le principal but de cette pratique est de détecter les problèmes d'intégration au plus tôt lors du développement. De plus, elle permet d'automatiser l'exécution des suites de tests et de voir l'évolution du développement du logiciel.
 
 <br>
 
 <div align="right">
 
-**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Git)**
+**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue)**
 
 </div>
 
@@ -49,7 +49,7 @@
 
 | 📚 Notions publiées | 🗂️ Catégories explorées | 💻 Notions disponibles |
 |:---:|:---:|:---:|
-| **16** | **6** | **30** |
+| **17** | **6** | **30** |
 
 </div>
 
@@ -62,25 +62,25 @@ Voici les dix dernières notions ajoutées au dictionnaire.
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
 
-| 1 | 2026-12-08 | 💻 Git | Développement | [Consulter](https://fr.wikipedia.org/wiki/Git) |
+| 1 | 2026-12-09 | ☁️ Intégration continue | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue) |
 
-| 2 | 2026-12-07 | 🔐 Chiffrement de bout en bout | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout) |
+| 2 | 2026-12-08 | 💻 Git | Développement | [Consulter](https://fr.wikipedia.org/wiki/Git) |
 
-| 3 | 2026-12-06 | 🔐 OAuth | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/OAuth) |
+| 3 | 2026-12-07 | 🔐 Chiffrement de bout en bout | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout) |
 
-| 4 | 2026-12-05 | 🔐 Cryptographie asymétrique | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique) |
+| 4 | 2026-12-06 | 🔐 OAuth | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/OAuth) |
 
-| 5 | 2026-12-04 | 🔐 Zero trust | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Zero_trust) |
+| 5 | 2026-12-05 | 🔐 Cryptographie asymétrique | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique) |
 
-| 6 | 2026-12-03 | 🗄️ Lac de données | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es) |
+| 6 | 2026-12-04 | 🔐 Zero trust | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Zero_trust) |
 
-| 7 | 2026-12-02 | 🗄️ Base de données relationnelle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle) |
+| 7 | 2026-12-03 | 🗄️ Lac de données | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es) |
 
-| 8 | 2026-11-30 | 🗄️ NoSQL | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/NoSQL) |
+| 8 | 2026-12-02 | 🗄️ Base de données relationnelle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle) |
 
-| 9 | 2026-11-29 | ☁️ Infrastructure as code | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Infrastructure_as_code) |
+| 9 | 2026-11-30 | 🗄️ NoSQL | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/NoSQL) |
 
-| 10 | 2026-11-28 | 🏗️ Microservices | Architecture logicielle | [Consulter](https://fr.wikipedia.org/wiki/Microservices) |
+| 10 | 2026-11-29 | ☁️ Infrastructure as code | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Infrastructure_as_code) |
 
 
 ---
@@ -122,6 +122,6 @@ Son objectif est simple : découvrir régulièrement de nouvelles notions inform
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 08 décembre 2026 à 19:46 (UTC)</sub>
+<sub>Dernière synchronisation : 09 décembre 2026 à 22:44 (UTC)</sub>
 
 </div>

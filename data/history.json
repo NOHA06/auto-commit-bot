@@ -160,6 +160,16 @@
       "icon": "💻",
       "date": "2026-12-08",
       "publishedAt": "2026-12-08T17:32:56.165Z"
+    },
+    {
+      "topic": "Intégration_continue",
+      "title": "Intégration continue",
+      "extract": "L'intégration continue, est un ensemble de pratiques utilisées en génie logiciel consistant à vérifier à chaque modification de code source que le résultat des modifications ne produit pas de régression dans l'application développée. Le concept a pour la première fois été mentionné par Grady Booch et se réfère généralement à la pratique de l'extreme programming. Le principal but de cette pratique est de détecter les problèmes d'intégration au plus tôt lors du développement. De plus, elle permet d'automatiser l'exécution des suites de tests et de voir l'évolution du développement du logiciel.",
+      "url": "https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue",
+      "category": "Cloud & DevOps",
+      "icon": "☁️",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T22:44:53.455Z"
     }
   ]
 }
