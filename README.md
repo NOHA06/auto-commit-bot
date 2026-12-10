@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-09
+  Généré le 2026-12-10
 -->
 
 <div align="center">
@@ -25,17 +25,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>☁️ Cloud & DevOps — Intégration continue</strong></summary>
+<summary><strong>💻 Développement — Programmation orientée objet</strong></summary>
 
 <br>
 
-> L'intégration continue, est un ensemble de pratiques utilisées en génie logiciel consistant à vérifier à chaque modification de code source que le résultat des modifications ne produit pas de régression dans l'application développée. Le concept a pour la première fois été mentionné par Grady Booch et se réfère généralement à la pratique de l'extreme programming. Le principal but de cette pratique est de détecter les problèmes d'intégration au plus tôt lors du développement. De plus, elle permet d'automatiser l'exécution des suites de tests et de voir l'évolution du développement du logiciel.
+> La programmation orientée objet (POO), ou programmation par objet, est un paradigme de programmation informatique. Elle consiste en la définition et l'interaction de briques logicielles appelées objets ; un objet représente un concept, une idée ou toute entité du monde physique, comme une voiture, une personne ou encore une page d'un livre. Il possède une structure interne et un comportement, et il interagit avec ses pairs. Il s'agit donc de représenter ces objets et leurs relations ; l'interaction entre les objets via leurs relations permet de concevoir et réaliser les fonctionnalités attendues, de mieux résoudre le ou les problèmes. Dès lors, l'étape de modélisation revêt une importance majeure et nécessaire pour la POO. C'est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
 
 <br>
 
 <div align="right">
 
-**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue)**
+**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet)**
 
 </div>
 
@@ -49,7 +49,7 @@
 
 | 📚 Notions publiées | 🗂️ Catégories explorées | 💻 Notions disponibles |
 |:---:|:---:|:---:|
-| **17** | **6** | **30** |
+| **18** | **6** | **30** |
 
 </div>
 
@@ -62,25 +62,25 @@ Voici les dix dernières notions ajoutées au dictionnaire.
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
 
-| 1 | 2026-12-09 | ☁️ Intégration continue | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue) |
+| 1 | 2026-12-10 | 💻 Programmation orientée objet | Développement | [Consulter](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet) |
 
-| 2 | 2026-12-08 | 💻 Git | Développement | [Consulter](https://fr.wikipedia.org/wiki/Git) |
+| 2 | 2026-12-09 | ☁️ Intégration continue | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue) |
 
-| 3 | 2026-12-07 | 🔐 Chiffrement de bout en bout | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout) |
+| 3 | 2026-12-08 | 💻 Git | Développement | [Consulter](https://fr.wikipedia.org/wiki/Git) |
 
-| 4 | 2026-12-06 | 🔐 OAuth | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/OAuth) |
+| 4 | 2026-12-07 | 🔐 Chiffrement de bout en bout | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout) |
 
-| 5 | 2026-12-05 | 🔐 Cryptographie asymétrique | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique) |
+| 5 | 2026-12-06 | 🔐 OAuth | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/OAuth) |
 
-| 6 | 2026-12-04 | 🔐 Zero trust | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Zero_trust) |
+| 6 | 2026-12-05 | 🔐 Cryptographie asymétrique | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique) |
 
-| 7 | 2026-12-03 | 🗄️ Lac de données | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es) |
+| 7 | 2026-12-04 | 🔐 Zero trust | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Zero_trust) |
 
-| 8 | 2026-12-02 | 🗄️ Base de données relationnelle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle) |
+| 8 | 2026-12-03 | 🗄️ Lac de données | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es) |
 
-| 9 | 2026-11-30 | 🗄️ NoSQL | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/NoSQL) |
+| 9 | 2026-12-02 | 🗄️ Base de données relationnelle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle) |
 
-| 10 | 2026-11-29 | ☁️ Infrastructure as code | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Infrastructure_as_code) |
+| 10 | 2026-11-30 | 🗄️ NoSQL | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/NoSQL) |
 
 
 ---
@@ -122,6 +122,6 @@ Son objectif est simple : découvrir régulièrement de nouvelles notions inform
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 09 décembre 2026 à 22:44 (UTC)</sub>
+<sub>Dernière synchronisation : 10 décembre 2026 à 18:07 (UTC)</sub>
 
 </div>
