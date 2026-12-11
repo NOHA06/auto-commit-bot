@@ -180,6 +180,16 @@
       "icon": "💻",
       "date": "2026-12-10",
       "publishedAt": "2026-12-10T18:07:16.235Z"
+    },
+    {
+      "topic": "Framework",
+      "title": "Framework",
+      "extract": "En programmation informatique, un framework est un ensemble cohérent de composants logiciels structurels qui sert à créer les fondations ainsi que les grandes lignes de tout ou partie d'un logiciel, c'est-à-dire une architecture.",
+      "url": "https://fr.wikipedia.org/wiki/Framework",
+      "category": "Développement",
+      "icon": "💻",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:40:19.024Z"
     }
   ]
 }
