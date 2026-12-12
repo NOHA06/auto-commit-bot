@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-11
+  Généré le 2026-12-12
 -->
 
 <div align="center">
@@ -25,17 +25,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>💻 Développement — Framework</strong></summary>
+<summary><strong>🏗️ Architecture logicielle — Architecture logicielle</strong></summary>
 
 <br>
 
-> En programmation informatique, un framework est un ensemble cohérent de composants logiciels structurels qui sert à créer les fondations ainsi que les grandes lignes de tout ou partie d'un logiciel, c'est-à-dire une architecture.
+> En informatique, l’architecture logicielle décrit d’une manière symbolique et schématique les différents éléments d’un ou de plusieurs systèmes informatiques, leurs interrelations et leurs interactions. Contrairement aux spécifications produites par l’analyse fonctionnelle, le modèle d'architecture, produit lors de la phase de conception, ne décrit pas ce que doit réaliser un système informatique mais plutôt comment il doit être conçu de manière à répondre aux spécifications. L’analyse décrit le « quoi faire » alors que l’architecture décrit le « comment le faire ».
 
 <br>
 
 <div align="right">
 
-**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Framework)**
+**📖 [Découvrir la source originale sur Wikipédia](https://fr.wikipedia.org/wiki/Architecture_logicielle)**
 
 </div>
 
@@ -49,7 +49,7 @@
 
 | 📚 Notions publiées | 🗂️ Catégories explorées | 💻 Notions disponibles |
 |:---:|:---:|:---:|
-| **19** | **6** | **30** |
+| **20** | **6** | **30** |
 
 </div>
 
@@ -62,25 +62,25 @@ Voici les dix dernières notions ajoutées au dictionnaire.
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
 
-| 1 | 2026-12-11 | 💻 Framework | Développement | [Consulter](https://fr.wikipedia.org/wiki/Framework) |
+| 1 | 2026-12-12 | 🏗️ Architecture logicielle | Architecture logicielle | [Consulter](https://fr.wikipedia.org/wiki/Architecture_logicielle) |
 
-| 2 | 2026-12-10 | 💻 Programmation orientée objet | Développement | [Consulter](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet) |
+| 2 | 2026-12-11 | 💻 Framework | Développement | [Consulter](https://fr.wikipedia.org/wiki/Framework) |
 
-| 3 | 2026-12-09 | ☁️ Intégration continue | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue) |
+| 3 | 2026-12-10 | 💻 Programmation orientée objet | Développement | [Consulter](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet) |
 
-| 4 | 2026-12-08 | 💻 Git | Développement | [Consulter](https://fr.wikipedia.org/wiki/Git) |
+| 4 | 2026-12-09 | ☁️ Intégration continue | Cloud & DevOps | [Consulter](https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue) |
 
-| 5 | 2026-12-07 | 🔐 Chiffrement de bout en bout | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout) |
+| 5 | 2026-12-08 | 💻 Git | Développement | [Consulter](https://fr.wikipedia.org/wiki/Git) |
 
-| 6 | 2026-12-06 | 🔐 OAuth | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/OAuth) |
+| 6 | 2026-12-07 | 🔐 Chiffrement de bout en bout | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout) |
 
-| 7 | 2026-12-05 | 🔐 Cryptographie asymétrique | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique) |
+| 7 | 2026-12-06 | 🔐 OAuth | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/OAuth) |
 
-| 8 | 2026-12-04 | 🔐 Zero trust | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Zero_trust) |
+| 8 | 2026-12-05 | 🔐 Cryptographie asymétrique | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique) |
 
-| 9 | 2026-12-03 | 🗄️ Lac de données | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es) |
+| 9 | 2026-12-04 | 🔐 Zero trust | Cybersécurité | [Consulter](https://fr.wikipedia.org/wiki/Zero_trust) |
 
-| 10 | 2026-12-02 | 🗄️ Base de données relationnelle | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle) |
+| 10 | 2026-12-03 | 🗄️ Lac de données | Data & Bases de données | [Consulter](https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es) |
 
 
 ---
@@ -122,6 +122,6 @@ Son objectif est simple : découvrir régulièrement de nouvelles notions inform
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 11 décembre 2026 à 00:40 (UTC)</sub>
+<sub>Dernière synchronisation : 12 décembre 2026 à 00:48 (UTC)</sub>
 
 </div>
