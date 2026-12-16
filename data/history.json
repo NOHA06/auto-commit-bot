@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "publications": [
     {
       "topic": "Grand_modèle_de_langage",
@@ -220,6 +220,26 @@
       "icon": "🌐",
       "date": "2026-12-15",
       "publishedAt": "2026-12-15T04:02:10.329Z"
+    },
+    {
+      "topic": "Apprentissage_automatique",
+      "title": "Apprentissage automatique",
+      "extract": "L'apprentissage automatique, apprentissage artificiel ou apprentissage statistique est un champ d'étude de l'intelligence artificielle qui se fonde sur des approches mathématiques et statistiques pour donner aux ordinateurs la capacité d'« apprendre » à partir de données, c'est-à-dire d'améliorer leurs performances à résoudre des tâches sans être explicitement programmés pour chacune. Plus largement, il concerne la conception, l'analyse, l'optimisation, le développement et l'implémentation de telles méthodes. On parle d'apprentissage statistique car l'apprentissage consiste à créer un modèle dont l'erreur statistique moyenne est la plus faible possible.",
+      "url": "https://fr.wikipedia.org/wiki/Apprentissage_automatique",
+      "category": "Intelligence artificielle",
+      "icon": "🤖",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T13:30:48.090Z"
     }
-  ]
+  ],
+  "skipped": {
+    "Inférence": "2026-12-16",
+    "Informatique_nuageuse": "2026-12-16",
+    "Serverless": "2026-12-16",
+    "Conteneur_informatique": "2026-12-16",
+    "Stockage_clé-valeur": "2026-12-16",
+    "Bus_de_données_d'entreprise": "2026-12-16",
+    "Pare-feu": "2026-12-16",
+    "API_REST": "2026-12-16"
+  }
 }
