@@ -68,7 +68,11 @@
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-_L'astuce du jour est publiée en fin d'après-midi._
+**Linux** — Surveille processeur, mémoire et processus de façon interactive.
+
+```bash
+htop
+```
 
 ---
 
