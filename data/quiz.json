@@ -1,3 +1,17 @@
 {
-  "quizzes": []
+  "quizzes": [
+    {
+      "date": "2026-12-16",
+      "topic": "Apprentissage_automatique",
+      "question": "Quelle notion correspond à cette définition ?",
+      "definition": "L'████, apprentissage artificiel ou apprentissage statistique est un champ d'étude de l'intelligence artificielle qui se fonde sur des approches mathématiques et statistiques pour donner aux ordinateurs la capacité d'« apprendre » à partir de données, c'est-à-dire d'améliorer leurs performances à résoudre des tâches sans être explicitement programmés pour chacune.  Plus largement, il concerne la conception, l'analyse, l'optimisation, le développement et l'implémentation de telles méthodes.",
+      "options": [
+        "Apprentissage automatique",
+        "Inférence",
+        "Traitement automatique des langues",
+        "Réseau de neurones artificiel"
+      ],
+      "answer": 0
+    }
+  ]
 }

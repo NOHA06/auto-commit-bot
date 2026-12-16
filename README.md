@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/S%C3%A9rie-2%20jours-F97316?style=for-the-badge" alt="Série : 2 jours">
   <img src="https://img.shields.io/badge/Notions-23%2F101-7C3AED?style=for-the-badge" alt="Notions : 23/101">
-  <img src="https://img.shields.io/badge/Quiz-0-00A859?style=for-the-badge" alt="Quiz : 0">
+  <img src="https://img.shields.io/badge/Quiz-1-00A859?style=for-the-badge" alt="Quiz : 1">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
 
@@ -46,7 +46,23 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-_Le quiz du jour est publié vers midi._
+> L'████, apprentissage artificiel ou apprentissage statistique est un champ d'étude de l'intelligence artificielle qui se fonde sur des approches mathématiques et statistiques pour donner aux ordinateurs la capacité d'« apprendre » à partir de données, c'est-à-dire d'améliorer leurs performances à résoudre des tâches sans être explicitement programmés pour chacune. Plus largement, il concerne la conception, l'analyse, l'optimisation, le développement et l'implémentation de telles méthodes.
+
+**Quelle notion correspond à cette définition ?**
+
+- **A.** Apprentissage automatique
+- **B.** Inférence
+- **C.** Traitement automatique des langues
+- **D.** Réseau de neurones artificiel
+
+<details>
+<summary>👀 Voir la réponse</summary>
+
+<br>
+
+✅ **A. Apprentissage automatique**
+
+</details>
 
 ---
 
