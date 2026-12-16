@@ -1,0 +1,22 @@
+{
+  "updatedOn": "2026-12-16",
+  "updatedAt": "2026-12-16T13:30:51.352Z",
+  "publications": 23,
+  "distinctNotions": 23,
+  "catalogSize": 101,
+  "progress": 23,
+  "quizzes": 1,
+  "astuces": 1,
+  "currentStreak": 2,
+  "longestStreak": 12,
+  "firstPublication": "2026-11-22",
+  "perCategory": {
+    "Intelligence artificielle": 5,
+    "Data & Bases de données": 4,
+    "Cloud & DevOps": 3,
+    "Architecture logicielle": 2,
+    "Cybersécurité": 4,
+    "Développement": 3,
+    "Technologies émergentes": 2
+  }
+}
