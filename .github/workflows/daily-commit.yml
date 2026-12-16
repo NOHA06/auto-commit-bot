@@ -1,0 +1,125 @@
+name: Daily Tech Dictionary
+
+on:
+  schedule:
+    # Heures UTC = heure d'Abidjan. Minutes décalées de l'heure pile
+    # pour éviter les pics de charge de GitHub (moins de retards).
+    - cron: '17 6 * * *'   # 💡 notion
+    - cron: '23 11 * * *'  # 🧠 quiz
+    - cron: '41 16 * * *'  # 🛠️ astuce
+    - cron: '47 19 * * *'  # 📊 bilan / récap
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Créneau à exécuter (« tous » = les 4 à la suite, 4 commits)'
+        required: true
+        default: 'tous'
+        type: choice
+        options:
+          - tous
+          - notion
+          - quiz
+          - astuce
+          - recap
+
+# Une seule exécution à la fois : les créneaux ne se marchent pas dessus
+concurrency:
+  group: daily-tech-dictionary
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-dictionary:
+    name: Mise à jour du dictionnaire
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout du dépôt
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configuration de Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Configuration de Git
+        run: |
+          git config user.name "NOHA06"
+          git config user.email "${{ github.repository_owner_id }}+NOHA06@users.noreply.github.com"
+
+      # Le créneau est déduit du cron qui a déclenché le workflow
+      # (et non de l'heure réelle, car GitHub peut prendre du retard).
+      - name: Choix du créneau
+        id: slot
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            SLOT="${{ inputs.slot }}"
+          else
+            case "${{ github.event.schedule }}" in
+              '17 6 * * *')  SLOT=notion ;;
+              '23 11 * * *') SLOT=quiz ;;
+              '41 16 * * *') SLOT=astuce ;;
+              '47 19 * * *') SLOT=recap ;;
+              *) echo "Cron inconnu : ${{ github.event.schedule }}"; exit 1 ;;
+            esac
+          fi
+
+          if [ "$SLOT" = "tous" ]; then
+            SLOT="notion quiz astuce recap"
+          fi
+
+          echo "slots=$SLOT" >> "$GITHUB_OUTPUT"
+          echo "🎯 Créneau(x) : $SLOT"
+
+      # Un commit par créneau exécuté
+      - name: Génération et commits
+        run: |
+          COUNT=0
+          for SLOT in ${{ steps.slot.outputs.slots }}; do
+            echo "::group::Créneau $SLOT"
+            : > slot_output.txt
+            GITHUB_OUTPUT=slot_output.txt node bot.js --slot="$SLOT"
+            MESSAGE=$(grep '^message=' slot_output.txt | cut -d= -f2-)
+            rm -f slot_output.txt
+
+            git add -A
+
+            if git diff --cached --quiet; then
+              echo "ℹ️ Rien de nouveau pour « $SLOT »."
+            else
+              git commit -m "$MESSAGE" -m "Mise à jour automatique du $(TZ=Africa/Abidjan date +'%d/%m/%Y à %H:%M')"
+              COUNT=$((COUNT + 1))
+              echo "✅ Commit : $MESSAGE"
+            fi
+            echo "::endgroup::"
+          done
+          echo "COMMITS=$COUNT" >> "$GITHUB_ENV"
+
+      # Pull --rebase avant de pousser, au cas où un autre passage
+      # ou une modification manuelle serait arrivé entre-temps.
+      - name: Publication
+        if: env.COMMITS != '0'
+        run: |
+          for ATTEMPT in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && \
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            echo "⚠️ Tentative $ATTEMPT échouée, nouvel essai..."
+            sleep $((ATTEMPT * 5))
+          done
+          exit 1
+
+      - name: Résumé
+        if: success()
+        run: |
+          {
+            echo "## 📚 Dictionnaire Tech du Jour"
+            echo ""
+            echo "- 🎯 Créneau(x) : ${{ steps.slot.outputs.slots }}"
+            echo "- 📝 Commits publiés : ${COMMITS:-0}"
+            echo "- 📅 $(TZ=Africa/Abidjan date +'%d/%m/%Y %H:%M') (Abidjan)"
+          } >> "$GITHUB_STEP_SUMMARY"

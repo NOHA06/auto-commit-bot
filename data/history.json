@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "publications": [
+    {
+      "topic": "Grand_modèle_de_langage",
+      "title": "Grand modèle de langage",
+      "extract": "Un grand modèle de langage, grand modèle linguistique, grand modèle de langue, modèle de langage de grande taille ou encore modèle massif de langage est un modèle de langage possédant un nombre élevé de paramètres.",
+      "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage",
+      "category": "Intelligence artificielle",
+      "icon": "🤖",
+      "date": "2026-11-22",
+      "publishedAt": "2026-11-22T13:52:45.060Z"
+    },
+    {
+      "topic": "Apprentissage_par_renforcement",
+      "title": "Apprentissage par renforcement",
+      "extract": "En intelligence artificielle, plus précisément en apprentissage automatique, l'apprentissage par renforcement consiste, pour un agent autonome, à apprendre pour chaque instant à prendre la meilleure action qui maximisera une récompense qui n'arrive qu'à des moments rares ou uniquement lors de la réussite ou de l'échec terminal d'une tâche.",
+      "url": "https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement",
+      "category": "Intelligence artificielle",
+      "icon": "🤖",
+      "date": "2026-11-23",
+      "publishedAt": "2026-11-23T19:28:28.879Z"
+    },
+    {
+      "topic": "Base_de_données_vectorielle",
+      "title": "Base de données vectorielle",
+      "extract": "Une base de données vectorielle est une base de données utilisée pour stocker des vecteurs à haute dimension.",
+      "url": "https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_vectorielle",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-11-24",
+      "publishedAt": "2026-11-24T19:05:33.907Z"
+    },
+    {
+      "topic": "Generative_adversarial_network",
+      "title": "Réseaux antagonistes génératifs",
+      "extract": "En intelligence artificielle, les réseaux antagonistes génératifs parfois aussi appelés réseaux adverses génératifs sont une classe d'algorithmes d'apprentissage non supervisé. Ces algorithmes ont été introduits par Goodfellow et al. 2014. Ils permettent de générer des images avec un fort degré de réalisme.",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9seaux_antagonistes_g%C3%A9n%C3%A9ratifs",
+      "category": "Intelligence artificielle",
+      "icon": "🤖",
+      "date": "2026-11-25",
+      "publishedAt": "2026-11-25T18:10:55.003Z"
+    },
+    {
+      "topic": "Réseau_de_neurones_artificiel",
+      "title": "Réseau de neurones artificiels",
+      "extract": "Un réseau de neurones artificiels, ou réseau neuronal artificiel, est un système informatique dont la conception est inspirée à l'origine du fonctionnement des neurones mais qui, par la suite, s'est rapproché des méthodes statistiques.",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels",
+      "category": "Intelligence artificielle",
+      "icon": "🤖",
+      "date": "2026-11-26",
+      "publishedAt": "2026-11-26T17:53:26.006Z"
+    },
+    {
+      "topic": "Kubernetes",
+      "title": "Kubernetes",
+      "extract": "Kubernetes est un système open source qui vise à fournir une « plate-forme permettant d'automatiser le déploiement, la montée en charge et la mise en œuvre de conteneurs d'application sur des grappes de serveurs ». Il fonctionne avec toute une série de technologies de conteneurisation, et est souvent utilisé avec Docker. Il a été conçu à l'origine par Google, puis offert à la Cloud Native Computing Foundation.",
+      "url": "https://fr.wikipedia.org/wiki/Kubernetes",
+      "category": "Cloud & DevOps",
+      "icon": "☁️",
+      "date": "2026-11-27",
+      "publishedAt": "2026-11-27T17:39:42.551Z"
+    },
+    {
+      "topic": "Microservices",
+      "title": "Microservices",
+      "extract": "En informatique, les microservices sont des services logiciels. L’architecture en microservices est une variante du style architectural orienté services (SOA), qui structure une application comme un ensemble de services faiblement couplés. Les microservices, indépendants les uns des autres, communiquent entre eux à l’aide d’API indépendantes du langage de programmation.",
+      "url": "https://fr.wikipedia.org/wiki/Microservices",
+      "category": "Architecture logicielle",
+      "icon": "🏗️",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T16:23:55.758Z"
+    },
+    {
+      "topic": "Infrastructure_as_code",
+      "title": "Infrastructure as code",
+      "extract": "L'Infrastructure as code (IaC) est un ensemble de mécanismes permettant de gérer, par des fichiers descripteurs ou des scripts (code informatique), une infrastructure (informatique) virtuelle.",
+      "url": "https://fr.wikipedia.org/wiki/Infrastructure_as_code",
+      "category": "Cloud & DevOps",
+      "icon": "☁️",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T16:30:29.547Z"
+    },
+    {
+      "topic": "NoSQL",
+      "title": "NoSQL",
+      "extract": "En informatique et en bases de données, NoSQL désigne une famille de systèmes de gestion de base de données (SGBD) qui s'écarte du paradigme classique des bases relationnelles. L'explicitation la plus populaire de l'acronyme est Not only SQL même si cette interprétation peut être discutée.",
+      "url": "https://fr.wikipedia.org/wiki/NoSQL",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T20:30:24.898Z"
+    },
+    {
+      "topic": "Base_de_données_relationnelle",
+      "title": "Base de données relationnelle",
+      "extract": "En informatique, une base de données relationnelle est une base de données où l'information est organisée dans des tableaux à deux dimensions appelés des relations ou tables, selon le modèle introduit par Edgar F. Codd en 1970. Selon ce modèle relationnel, une base de données consiste en une ou plusieurs relations. Les lignes de ces relations sont appelées des nuplets ou enregistrements. Les colonnes sont appelées des attributs.",
+      "url": "https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_relationnelle",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T04:59:22.291Z"
+    },
+    {
+      "topic": "Lac_de_données",
+      "title": "Lac de données",
+      "extract": "Un lac de données est une méthode de stockage de données massives utilisée par le big data. Ces données sont gardées dans leurs formats originaux ou sont très peu transformées. Le lac de données donne la priorité au stockage rapide et volumineux de données hétérogènes en adoptant une architecture en cluster. Il n'est pas optimisé pour les requêtes SQL comme les SGBD relationnels classiques, et s'écarte des propriétés ACID traditionnelles. On parle depuis 2010 de SGBD NoSQL.",
+      "url": "https://fr.wikipedia.org/wiki/Lac_de_donn%C3%A9es",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T09:26:34.094Z"
+    },
+    {
+      "topic": "Zero_trust",
+      "title": "Zero trust",
+      "extract": "En cybersécurité, le concept zero trust, ou architecture zero trust, ou accès au réseau zero trust, parfois défini comme sécurité sans périmètre, est un modèle de sécurité informatique appliquée aux systèmes d'informations.",
+      "url": "https://fr.wikipedia.org/wiki/Zero_trust",
+      "category": "Cybersécurité",
+      "icon": "🔐",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T16:25:01.743Z"
+    },
+    {
+      "topic": "Cryptographie_asymétrique",
+      "title": "Cryptographie asymétrique",
+      "extract": "La cryptographie asymétrique, ou cryptographie à clé publique est un domaine relativement récent de la cryptographie. Elle permet d'assurer la confidentialité d'une communication, ou d'authentifier les participants, sans que cela repose sur une donnée secrète partagée entre ceux-ci, contrairement à la cryptographie symétrique qui nécessite ce secret partagé préalable.",
+      "url": "https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique",
+      "category": "Cybersécurité",
+      "icon": "🔐",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T16:35:02.553Z"
+    },
+    {
+      "topic": "OAuth",
+      "title": "OAuth",
+      "extract": "OAuth est un protocole libre qui permet d'autoriser un site web, un logiciel ou une application à utiliser l'API sécurisée d'un autre site web pour le compte d'un utilisateur. OAuth n'est pas un protocole d'authentification, mais de « délégation d'autorisation ».",
+      "url": "https://fr.wikipedia.org/wiki/OAuth",
+      "category": "Cybersécurité",
+      "icon": "🔐",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T16:35:35.717Z"
+    },
+    {
+      "topic": "Chiffrement_de_bout_en_bout",
+      "title": "Chiffrement de bout en bout",
+      "extract": "Le chiffrement de bout en bout est un système de communication où seules les personnes qui communiquent peuvent lire les messages échangés. En principe, il empêche l'écoute électronique, y compris par les fournisseurs de télécommunications, par les fournisseurs d'accès Internet et même par le fournisseur du service de communication. Avec le chiffrement de bout en bout, personne n'est en mesure d'accéder aux clés cryptographiques nécessaires pour déchiffrer la conversation.",
+      "url": "https://fr.wikipedia.org/wiki/Chiffrement_de_bout_en_bout",
+      "category": "Cybersécurité",
+      "icon": "🔐",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T20:59:51.554Z"
+    },
+    {
+      "topic": "Git",
+      "title": "Git",
+      "extract": "Git est un logiciel de gestion de versions décentralisé. C'est un logiciel libre et gratuit, créé en 2005 par Linus Torvalds, auteur du noyau Linux, et distribué selon les termes de la licence publique générale GNU version 2. Git est maintenu par Junio Hamano depuis juillet 2005.",
+      "url": "https://fr.wikipedia.org/wiki/Git",
+      "category": "Développement",
+      "icon": "💻",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T17:32:56.165Z"
+    },
+    {
+      "topic": "Intégration_continue",
+      "title": "Intégration continue",
+      "extract": "L'intégration continue, est un ensemble de pratiques utilisées en génie logiciel consistant à vérifier à chaque modification de code source que le résultat des modifications ne produit pas de régression dans l'application développée. Le concept a pour la première fois été mentionné par Grady Booch et se réfère généralement à la pratique de l'extreme programming. Le principal but de cette pratique est de détecter les problèmes d'intégration au plus tôt lors du développement. De plus, elle permet d'automatiser l'exécution des suites de tests et de voir l'évolution du développement du logiciel.",
+      "url": "https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue",
+      "category": "Cloud & DevOps",
+      "icon": "☁️",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T22:44:53.455Z"
+    },
+    {
+      "topic": "Programmation_orientée_objet",
+      "title": "Programmation orientée objet",
+      "extract": "La programmation orientée objet (POO), ou programmation par objet, est un paradigme de programmation informatique. Elle consiste en la définition et l'interaction de briques logicielles appelées objets ; un objet représente un concept, une idée ou toute entité du monde physique, comme une voiture, une personne ou encore une page d'un livre. Il possède une structure interne et un comportement, et il interagit avec ses pairs. Il s'agit donc de représenter ces objets et leurs relations ; l'interaction entre les objets via leurs relations permet de concevoir et réaliser les fonctionnalités attendues, de mieux résoudre le ou les problèmes. Dès lors, l'étape de modélisation revêt une importance majeure et nécessaire pour la POO. C'est elle qui permet de transcrire les éléments du réel sous forme virtuelle.",
+      "url": "https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet",
+      "category": "Développement",
+      "icon": "💻",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T18:07:16.235Z"
+    },
+    {
+      "topic": "Framework",
+      "title": "Framework",
+      "extract": "En programmation informatique, un framework est un ensemble cohérent de composants logiciels structurels qui sert à créer les fondations ainsi que les grandes lignes de tout ou partie d'un logiciel, c'est-à-dire une architecture.",
+      "url": "https://fr.wikipedia.org/wiki/Framework",
+      "category": "Développement",
+      "icon": "💻",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:40:19.024Z"
+    },
+    {
+      "topic": "Architecture_logicielle",
+      "title": "Architecture logicielle",
+      "extract": "En informatique, l’architecture logicielle décrit d’une manière symbolique et schématique les différents éléments d’un ou de plusieurs systèmes informatiques, leurs interrelations et leurs interactions. Contrairement aux spécifications produites par l’analyse fonctionnelle, le modèle d'architecture, produit lors de la phase de conception, ne décrit pas ce que doit réaliser un système informatique mais plutôt comment il doit être conçu de manière à répondre aux spécifications. L’analyse décrit le « quoi faire » alors que l’architecture décrit le « comment le faire ».",
+      "url": "https://fr.wikipedia.org/wiki/Architecture_logicielle",
+      "category": "Architecture logicielle",
+      "icon": "🏗️",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T00:48:51.474Z"
+    },
+    {
+      "topic": "Blockchain",
+      "title": "Blockchain",
+      "extract": "Une blockchain ou rarement une chaîne de blocs est une technologie numérique de stockage et de transmission d'informations sans autorité centrale, mise au point pour le système Bitcoin en 2009 puis élargie à d'autres usages.",
+      "url": "https://fr.wikipedia.org/wiki/Blockchain",
+      "category": "Technologies émergentes",
+      "icon": "🌐",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T23:07:03.717Z"
+    },
+    {
+      "topic": "Internet_des_objets",
+      "title": "Internet des objets",
+      "extract": "L'Internet des objets ou IdO est l'interconnexion entre l'Internet et des objets, des lieux et des environnements physiques. L'appellation désigne un nombre croissant d'objets connectés à Internet permettant ainsi une communication entre nos biens dits physiques et leurs existences numériques. Ces formes de connexions permettent de rassembler de nouvelles masses de données sur le réseau et donc, de nouvelles connaissances et formes de savoirs.",
+      "url": "https://fr.wikipedia.org/wiki/Internet_des_objets",
+      "category": "Technologies émergentes",
+      "icon": "🌐",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T04:02:10.329Z"
+    }
+  ]
+}
