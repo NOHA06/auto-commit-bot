@@ -12,6 +12,19 @@
         "Réseau de neurones artificiel"
       ],
       "answer": 0
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Apprentissage_profond",
+      "question": "Quelle notion correspond à cette définition ?",
+      "definition": "L'████ ou apprentissage en profondeur est un sous-domaine de l’intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes.  Cette méthode permet à la machine d'apprendre des représentations hiérarchisées directement à partir des données, sans qu'un expert humain n'ait à expliciter les règles.",
+      "options": [
+        "Apprentissage profond",
+        "Apprentissage par renforcement",
+        "Traitement automatique des langues",
+        "Agent intelligent"
+      ],
+      "answer": 0
     }
   ]
 }
