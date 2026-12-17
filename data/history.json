@@ -230,6 +230,16 @@
       "icon": "🤖",
       "date": "2026-12-16",
       "publishedAt": "2026-12-16T13:30:48.090Z"
+    },
+    {
+      "topic": "Apprentissage_profond",
+      "title": "Apprentissage profond",
+      "extract": "L'apprentissage profond ou apprentissage en profondeur est un sous-domaine de l’intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. Cette méthode permet à la machine d'apprendre des représentations hiérarchisées directement à partir des données, sans qu'un expert humain n'ait à expliciter les règles.",
+      "url": "https://fr.wikipedia.org/wiki/Apprentissage_profond",
+      "category": "Intelligence artificielle",
+      "icon": "🤖",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T01:07:10.200Z"
     }
   ],
   "skipped": {
