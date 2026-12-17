@@ -6,6 +6,13 @@
       "tool": "Linux",
       "command": "htop",
       "tip": "Surveille processeur, mémoire et processus de façon interactive."
+    },
+    {
+      "date": "2026-12-17",
+      "id": "linux-ss",
+      "tool": "Linux",
+      "command": "ss -tulpn",
+      "tip": "Liste les ports ouverts et les programmes qui les écoutent."
     }
   ]
 }
