@@ -68,7 +68,11 @@
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-_L'astuce du jour est publiée en fin d'après-midi._
+**Linux** — Trouve les fichiers .log modifiés il y a plus de 7 jours.
+
+```bash
+find . -name "*.log" -mtime +7
+```
 
 ---
 
@@ -150,6 +154,6 @@ _Le premier récap sera publié dimanche._
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 18 décembre 2026 à 16:48 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 18 décembre 2026 à 20:46 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>

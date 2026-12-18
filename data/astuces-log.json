@@ -13,6 +13,13 @@
       "tool": "Linux",
       "command": "ss -tulpn",
       "tip": "Liste les ports ouverts et les programmes qui les écoutent."
+    },
+    {
+      "date": "2026-12-18",
+      "id": "linux-find",
+      "tool": "Linux",
+      "command": "find . -name \"*.log\" -mtime +7",
+      "tip": "Trouve les fichiers .log modifiés il y a plus de 7 jours."
     }
   ]
 }
