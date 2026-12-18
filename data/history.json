@@ -240,6 +240,16 @@
       "icon": "🤖",
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T01:07:10.200Z"
+    },
+    {
+      "topic": "Traitement_automatique_des_langues",
+      "title": "Traitement automatique des langues",
+      "extract": "Le traitement automatique des langues, en anglais natural language processing ou NLP, est un domaine multidisciplinaire impliquant la linguistique, l'informatique et l'intelligence artificielle, qui vise à créer des outils de traitement des langues naturelles pour diverses applications. Il ne doit pas être confondu avec la linguistique informatique, qui vise à analyser les langues au moyen d'outils informatiques.",
+      "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues",
+      "category": "Intelligence artificielle",
+      "icon": "🤖",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T12:55:40.838Z"
     }
   ],
   "skipped": {
