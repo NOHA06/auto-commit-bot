@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/S%C3%A9rie-4%20jours-F97316?style=for-the-badge" alt="Série : 4 jours">
   <img src="https://img.shields.io/badge/Notions-25%2F101-7C3AED?style=for-the-badge" alt="Notions : 25/101">
-  <img src="https://img.shields.io/badge/Quiz-2-00A859?style=for-the-badge" alt="Quiz : 2">
+  <img src="https://img.shields.io/badge/Quiz-3-00A859?style=for-the-badge" alt="Quiz : 3">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
 
@@ -46,7 +46,23 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-_Le quiz du jour est publié vers midi._
+> Le ████, en anglais natural language processing ou NLP, est un domaine multidisciplinaire impliquant la linguistique, l'informatique et l'intelligence artificielle, qui vise à créer des outils de traitement des langues naturelles pour diverses applications. Il ne doit pas être confondu avec la linguistique informatique, qui vise à analyser les langues au moyen d'outils informatiques.
+
+**Quelle notion correspond à cette définition ?**
+
+- **A.** Réseau neuronal convolutif
+- **B.** Apprentissage par renforcement
+- **C.** Agent intelligent
+- **D.** Traitement automatique des langues
+
+<details>
+<summary>👀 Voir la réponse</summary>
+
+<br>
+
+✅ **D. Traitement automatique des langues**
+
+</details>
 
 ---
 
@@ -134,6 +150,6 @@ _Le premier récap sera publié dimanche._
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 18 décembre 2026 à 12:55 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 18 décembre 2026 à 16:48 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>

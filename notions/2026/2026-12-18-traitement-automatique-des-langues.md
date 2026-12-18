@@ -8,6 +8,22 @@
 
 > Le traitement automatique des langues, en anglais natural language processing ou NLP, est un domaine multidisciplinaire impliquant la linguistique, l'informatique et l'intelligence artificielle, qui vise à créer des outils de traitement des langues naturelles pour diverses applications. Il ne doit pas être confondu avec la linguistique informatique, qui vise à analyser les langues au moyen d'outils informatiques.
 
+## 🧠 Quiz associé
+
+**Quelle notion correspond à cette définition ?**
+
+- A. Réseau neuronal convolutif
+- B. Apprentissage par renforcement
+- C. Agent intelligent
+- D. Traitement automatique des langues
+
+<details>
+<summary>Voir la réponse</summary>
+
+**D. Traitement automatique des langues**
+
+</details>
+
 ---
 
 [⬅️ Toutes les notions](../README.md) · [🏠 Accueil](../../README.md)

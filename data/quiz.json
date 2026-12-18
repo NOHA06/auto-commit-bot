@@ -25,6 +25,19 @@
         "Agent intelligent"
       ],
       "answer": 0
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Traitement_automatique_des_langues",
+      "question": "Quelle notion correspond à cette définition ?",
+      "definition": "Le ████, en anglais natural language processing ou NLP, est un domaine multidisciplinaire impliquant la linguistique, l'informatique et l'intelligence artificielle, qui vise à créer des outils de traitement des langues naturelles pour diverses applications.  Il ne doit pas être confondu avec la linguistique informatique, qui vise à analyser les langues au moyen d'outils informatiques.",
+      "options": [
+        "Réseau neuronal convolutif",
+        "Apprentissage par renforcement",
+        "Agent intelligent",
+        "Traitement automatique des langues"
+      ],
+      "answer": 3
     }
   ]
 }
