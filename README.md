@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/S%C3%A9rie-5%20jours-F97316?style=for-the-badge" alt="Série : 5 jours">
   <img src="https://img.shields.io/badge/Notions-26%2F101-7C3AED?style=for-the-badge" alt="Notions : 26/101">
-  <img src="https://img.shields.io/badge/Quiz-3-00A859?style=for-the-badge" alt="Quiz : 3">
+  <img src="https://img.shields.io/badge/Quiz-4-00A859?style=for-the-badge" alt="Quiz : 4">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
 
@@ -46,7 +46,23 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-_Le quiz du jour est publié vers midi._
+> La ████ est un domaine scientifique et une branche de l’intelligence artificielle qui traite de la façon dont les ordinateurs peuvent acquérir une compréhension de haut niveau à partir d'images ou de vidéos numériques. Du point de vue de l'ingénierie, il cherche à comprendre et à automatiser les tâches que le système visuel humain peut effectuer.
+
+**Quelle notion correspond à cette définition ?**
+
+- **A.** Apprentissage profond
+- **B.** Vision par ordinateur
+- **C.** Apprentissage automatique
+- **D.** Agent intelligent
+
+<details>
+<summary>👀 Voir la réponse</summary>
+
+<br>
+
+✅ **B. Vision par ordinateur**
+
+</details>
 
 ---
 
@@ -134,6 +150,6 @@ _Le premier récap sera publié dimanche._
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 19 décembre 2026 à 12:24 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 19 décembre 2026 à 15:57 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>

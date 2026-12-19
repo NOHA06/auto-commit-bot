@@ -38,6 +38,19 @@
         "Traitement automatique des langues"
       ],
       "answer": 3
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "Vision_par_ordinateur",
+      "question": "Quelle notion correspond à cette définition ?",
+      "definition": "La ████ est un domaine scientifique et une branche de l’intelligence artificielle qui traite de la façon dont les ordinateurs peuvent acquérir une compréhension de haut niveau à partir d'images ou de vidéos numériques.  Du point de vue de l'ingénierie, il cherche à comprendre et à automatiser les tâches que le système visuel humain peut effectuer.",
+      "options": [
+        "Apprentissage profond",
+        "Vision par ordinateur",
+        "Apprentissage automatique",
+        "Agent intelligent"
+      ],
+      "answer": 1
     }
   ]
 }
