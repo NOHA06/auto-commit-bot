@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-18
+  Généré le 2026-12-19
 -->
 
 <div align="center">
@@ -11,8 +11,8 @@
 ### Comprendre une technologie, une notion à la fois.
 
 <p>
-  <img src="https://img.shields.io/badge/S%C3%A9rie-4%20jours-F97316?style=for-the-badge" alt="Série : 4 jours">
-  <img src="https://img.shields.io/badge/Notions-25%2F101-7C3AED?style=for-the-badge" alt="Notions : 25/101">
+  <img src="https://img.shields.io/badge/S%C3%A9rie-5%20jours-F97316?style=for-the-badge" alt="Série : 5 jours">
+  <img src="https://img.shields.io/badge/Notions-26%2F101-7C3AED?style=for-the-badge" alt="Notions : 26/101">
   <img src="https://img.shields.io/badge/Quiz-3-00A859?style=for-the-badge" alt="Quiz : 3">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
@@ -26,17 +26,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>🤖 Intelligence artificielle — Traitement automatique des langues</strong></summary>
+<summary><strong>🤖 Intelligence artificielle — Vision par ordinateur</strong></summary>
 
 <br>
 
-> Le traitement automatique des langues, en anglais natural language processing ou NLP, est un domaine multidisciplinaire impliquant la linguistique, l'informatique et l'intelligence artificielle, qui vise à créer des outils de traitement des langues naturelles pour diverses applications. Il ne doit pas être confondu avec la linguistique informatique, qui vise à analyser les langues au moyen d'outils informatiques.
+> La vision par ordinateur est un domaine scientifique et une branche de l’intelligence artificielle qui traite de la façon dont les ordinateurs peuvent acquérir une compréhension de haut niveau à partir d'images ou de vidéos numériques. Du point de vue de l'ingénierie, il cherche à comprendre et à automatiser les tâches que le système visuel humain peut effectuer.
 
 <br>
 
 <div align="right">
 
-**📖 [Lire la fiche](notions/2026/2026-12-18-traitement-automatique-des-langues.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues)**
+**📖 [Lire la fiche](notions/2026/2026-12-19-vision-par-ordinateur.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur)**
 
 </div>
 
@@ -46,33 +46,13 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-> Le ████, en anglais natural language processing ou NLP, est un domaine multidisciplinaire impliquant la linguistique, l'informatique et l'intelligence artificielle, qui vise à créer des outils de traitement des langues naturelles pour diverses applications. Il ne doit pas être confondu avec la linguistique informatique, qui vise à analyser les langues au moyen d'outils informatiques.
-
-**Quelle notion correspond à cette définition ?**
-
-- **A.** Réseau neuronal convolutif
-- **B.** Apprentissage par renforcement
-- **C.** Agent intelligent
-- **D.** Traitement automatique des langues
-
-<details>
-<summary>👀 Voir la réponse</summary>
-
-<br>
-
-✅ **D. Traitement automatique des langues**
-
-</details>
+_Le quiz du jour est publié vers midi._
 
 ---
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-**Linux** — Trouve les fichiers .log modifiés il y a plus de 7 jours.
-
-```bash
-find . -name "*.log" -mtime +7
-```
+_L'astuce du jour est publiée en fin d'après-midi._
 
 ---
 
@@ -82,7 +62,7 @@ find . -name "*.log" -mtime +7
 
 | 📚 Notions publiées | 🎯 Progression | 🔥 Série en cours | 🏆 Meilleure série |
 |:---:|:---:|:---:|:---:|
-| **25** | **25 %** | **4 j** | **12 j** |
+| **26** | **26 %** | **5 j** | **12 j** |
 
 </div>
 
@@ -94,16 +74,16 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
-| 1 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
-| 2 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
-| 3 | 2026-12-16 | 🤖 [Apprentissage automatique](notions/2026/2026-12-16-apprentissage-automatique.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_automatique) |
-| 4 | 2026-12-15 | 🌐 [Internet des objets](notions/2026/2026-12-15-internet-des-objets.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Internet_des_objets) |
-| 5 | 2026-12-13 | 🌐 [Blockchain](notions/2026/2026-12-13-blockchain.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Blockchain) |
-| 6 | 2026-12-12 | 🏗️ [Architecture logicielle](notions/2026/2026-12-12-architecture-logicielle.md) | Architecture logicielle | [Wikipédia](https://fr.wikipedia.org/wiki/Architecture_logicielle) |
-| 7 | 2026-12-11 | 💻 [Framework](notions/2026/2026-12-11-framework.md) | Développement | [Wikipédia](https://fr.wikipedia.org/wiki/Framework) |
-| 8 | 2026-12-10 | 💻 [Programmation orientée objet](notions/2026/2026-12-10-programmation-orientee-objet.md) | Développement | [Wikipédia](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet) |
-| 9 | 2026-12-09 | ☁️ [Intégration continue](notions/2026/2026-12-09-integration-continue.md) | Cloud & DevOps | [Wikipédia](https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue) |
-| 10 | 2026-12-08 | 💻 [Git](notions/2026/2026-12-08-git.md) | Développement | [Wikipédia](https://fr.wikipedia.org/wiki/Git) |
+| 1 | 2026-12-19 | 🤖 [Vision par ordinateur](notions/2026/2026-12-19-vision-par-ordinateur.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur) |
+| 2 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
+| 3 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
+| 4 | 2026-12-16 | 🤖 [Apprentissage automatique](notions/2026/2026-12-16-apprentissage-automatique.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_automatique) |
+| 5 | 2026-12-15 | 🌐 [Internet des objets](notions/2026/2026-12-15-internet-des-objets.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Internet_des_objets) |
+| 6 | 2026-12-13 | 🌐 [Blockchain](notions/2026/2026-12-13-blockchain.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Blockchain) |
+| 7 | 2026-12-12 | 🏗️ [Architecture logicielle](notions/2026/2026-12-12-architecture-logicielle.md) | Architecture logicielle | [Wikipédia](https://fr.wikipedia.org/wiki/Architecture_logicielle) |
+| 8 | 2026-12-11 | 💻 [Framework](notions/2026/2026-12-11-framework.md) | Développement | [Wikipédia](https://fr.wikipedia.org/wiki/Framework) |
+| 9 | 2026-12-10 | 💻 [Programmation orientée objet](notions/2026/2026-12-10-programmation-orientee-objet.md) | Développement | [Wikipédia](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet) |
+| 10 | 2026-12-09 | ☁️ [Intégration continue](notions/2026/2026-12-09-integration-continue.md) | Cloud & DevOps | [Wikipédia](https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue) |
 
 ---
 
@@ -117,7 +97,7 @@ _Le premier récap sera publié dimanche._
 
 | Domaine | Description | Notions |
 |:---|:---|:---:|
-| 🤖 Intelligence artificielle | IA générative, modèles de langage, réseaux de neurones | 7 |
+| 🤖 Intelligence artificielle | IA générative, modèles de langage, réseaux de neurones | 8 |
 | 🗄️ Data & Bases de données | SQL, NoSQL, stockage et gestion des données | 4 |
 | ☁️ Cloud & DevOps | Cloud computing, conteneurs, automatisation | 3 |
 | 🔐 Cybersécurité | Protection, chiffrement, authentification | 4 |
@@ -154,6 +134,6 @@ _Le premier récap sera publié dimanche._
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 18 décembre 2026 à 23:07 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 19 décembre 2026 à 12:24 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>
