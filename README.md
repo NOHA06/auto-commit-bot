@@ -68,7 +68,11 @@
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-_L'astuce du jour est publiée en fin d'après-midi._
+**Docker** — Liste tous les conteneurs, y compris ceux qui sont arrêtés.
+
+```bash
+docker ps -a
+```
 
 ---
 
@@ -150,6 +154,6 @@ _Le premier récap sera publié dimanche._
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 19 décembre 2026 à 15:57 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 19 décembre 2026 à 19:57 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>

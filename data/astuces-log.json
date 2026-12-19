@@ -20,6 +20,13 @@
       "tool": "Linux",
       "command": "find . -name \"*.log\" -mtime +7",
       "tip": "Trouve les fichiers .log modifiés il y a plus de 7 jours."
+    },
+    {
+      "date": "2026-12-19",
+      "id": "docker-ps",
+      "tool": "Docker",
+      "command": "docker ps -a",
+      "tip": "Liste tous les conteneurs, y compris ceux qui sont arrêtés."
     }
   ]
 }
