@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/S%C3%A9rie-6%20jours-F97316?style=for-the-badge" alt="Série : 6 jours">
   <img src="https://img.shields.io/badge/Notions-27%2F101-7C3AED?style=for-the-badge" alt="Notions : 27/101">
-  <img src="https://img.shields.io/badge/Quiz-4-00A859?style=for-the-badge" alt="Quiz : 4">
+  <img src="https://img.shields.io/badge/Quiz-5-00A859?style=for-the-badge" alt="Quiz : 5">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
 
@@ -46,7 +46,23 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-_Le quiz du jour est publié vers midi._
+> En apprentissage automatique, un réseau de neurones convolutifs ou réseau de neurones à convolution est un type de réseau de neurones artificiels acycliques inventé en 1980 par Kunihiko Fukushima, dans lequel le motif de connexion entre les neurones est inspiré par le cortex visuel des animaux. Les neurones de cette région du cerveau sont arrangés de sorte qu'ils correspondent à des régions qui se chevauchent lors du pavage du champ visuel.
+
+**Quelle notion correspond à cette définition ?**
+
+- **A.** Apprentissage profond
+- **B.** Traitement automatique des langues
+- **C.** Generative adversarial network
+- **D.** Réseau neuronal convolutif
+
+<details>
+<summary>👀 Voir la réponse</summary>
+
+<br>
+
+✅ **D. Réseau neuronal convolutif**
+
+</details>
 
 ---
 
@@ -134,6 +150,6 @@ _Le premier récap sera publié dimanche._
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 20 décembre 2026 à 12:30 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 20 décembre 2026 à 16:11 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>
