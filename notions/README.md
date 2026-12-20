@@ -2,15 +2,16 @@
 
 Toutes les notions publiées, classées par catégorie.
 
-**26** notions sur **101** au catalogue.
+**27** notions sur **101** au catalogue.
 
-## 🤖 Intelligence artificielle (8)
+## 🤖 Intelligence artificielle (9)
 
 - [Apprentissage automatique](2026/2026-12-16-apprentissage-automatique.md) — <sub>2026-12-16</sub>
 - [Apprentissage par renforcement](2026/2026-11-23-apprentissage-par-renforcement.md) — <sub>2026-11-23</sub>
 - [Apprentissage profond](2026/2026-12-17-apprentissage-profond.md) — <sub>2026-12-17</sub>
 - [Grand modèle de langage](2026/2026-11-22-grand-modele-de-langage.md) — <sub>2026-11-22</sub>
 - [Réseau de neurones artificiels](2026/2026-11-26-reseau-de-neurones-artificiels.md) — <sub>2026-11-26</sub>
+- [Réseau neuronal convolutif](2026/2026-12-20-reseau-neuronal-convolutif.md) — <sub>2026-12-20</sub>
 - [Réseaux antagonistes génératifs](2026/2026-11-25-reseaux-antagonistes-generatifs.md) — <sub>2026-11-25</sub>
 - [Traitement automatique des langues](2026/2026-12-18-traitement-automatique-des-langues.md) — <sub>2026-12-18</sub>
 - [Vision par ordinateur](2026/2026-12-19-vision-par-ordinateur.md) — <sub>2026-12-19</sub>
