@@ -27,6 +27,13 @@
       "tool": "Docker",
       "command": "docker ps -a",
       "tip": "Liste tous les conteneurs, y compris ceux qui sont arrêtés."
+    },
+    {
+      "date": "2026-12-20",
+      "id": "linux-scp",
+      "tool": "Linux",
+      "command": "scp fichier.zip user@serveur:/tmp/",
+      "tip": "Copie un fichier vers un serveur distant via SSH."
     }
   ]
 }
