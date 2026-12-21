@@ -2,10 +2,11 @@
 
 Toutes les notions publiées, classées par catégorie.
 
-**27** notions sur **101** au catalogue.
+**28** notions sur **101** au catalogue.
 
-## 🤖 Intelligence artificielle (9)
+## 🤖 Intelligence artificielle (10)
 
+- [Agent intelligent](2026/2026-12-21-agent-intelligent.md) — <sub>2026-12-21</sub>
 - [Apprentissage automatique](2026/2026-12-16-apprentissage-automatique.md) — <sub>2026-12-16</sub>
 - [Apprentissage par renforcement](2026/2026-11-23-apprentissage-par-renforcement.md) — <sub>2026-11-23</sub>
 - [Apprentissage profond](2026/2026-12-17-apprentissage-profond.md) — <sub>2026-12-17</sub>
