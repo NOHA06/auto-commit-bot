@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-21
+  Généré le 2026-12-22
 -->
 
 <div align="center">
@@ -11,8 +11,8 @@
 ### Comprendre une technologie, une notion à la fois.
 
 <p>
-  <img src="https://img.shields.io/badge/S%C3%A9rie-7%20jours-F97316?style=for-the-badge" alt="Série : 7 jours">
-  <img src="https://img.shields.io/badge/Notions-28%2F101-7C3AED?style=for-the-badge" alt="Notions : 28/101">
+  <img src="https://img.shields.io/badge/S%C3%A9rie-8%20jours-F97316?style=for-the-badge" alt="Série : 8 jours">
+  <img src="https://img.shields.io/badge/Notions-29%2F101-7C3AED?style=for-the-badge" alt="Notions : 29/101">
   <img src="https://img.shields.io/badge/Quiz-6-00A859?style=for-the-badge" alt="Quiz : 6">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
@@ -26,17 +26,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>🤖 Intelligence artificielle — Agent intelligent</strong></summary>
+<summary><strong>🗄️ Data & Bases de données — Science des données</strong></summary>
 
 <br>
 
-> En intelligence artificielle, un agent intelligent (AI) est une entité autonome capable de percevoir son environnement via des capteurs, d'agir sur celui-ci au moyen d'effecteurs, et de poursuivre des objectifs définis, souvent à partir d'un prompt. Il peut être doté d'une persona ou d'une interface, et mobiliser des connaissances ou des mécanismes d'apprentissage pour optimiser ses actions.
+> La science des données est un domaine interdisciplinaire qui utilise les mathématiques, les statistiques, le calcul scientifique, les méthodes scientifiques, les process, les algorithmes et les systèmes informatiques automatisés pour extraire et extrapoler des connaissances à partir de grandes quantités de données brutes, structurées ou non. Elle est souvent associée aux données massives, à l'analyse des données, aux techniques d'apprentissage automatique comme l’apprentissage automatique et l'apprentissage profond.
 
 <br>
 
 <div align="right">
 
-**📖 [Lire la fiche](notions/2026/2026-12-21-agent-intelligent.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/Agent_intelligent)**
+**📖 [Lire la fiche](notions/2026/2026-12-22-science-des-donnees.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/Science_des_donn%C3%A9es)**
 
 </div>
 
@@ -46,33 +46,13 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-> En intelligence artificielle, un ████ (AI) est une entité autonome capable de percevoir son environnement via des capteurs, d'agir sur celui-ci au moyen d'effecteurs, et de poursuivre des objectifs définis, souvent à partir d'un prompt. Il peut être doté d'une persona ou d'une interface, et mobiliser des connaissances ou des mécanismes d'apprentissage pour optimiser ses actions.
-
-**Quelle notion correspond à cette définition ?**
-
-- **A.** Agent intelligent
-- **B.** Apprentissage automatique
-- **C.** Apprentissage par renforcement
-- **D.** Generative adversarial network
-
-<details>
-<summary>👀 Voir la réponse</summary>
-
-<br>
-
-✅ **A. Agent intelligent**
-
-</details>
+_Le quiz du jour est publié vers midi._
 
 ---
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-**Linux** — Affiche l'espace disque libre de chaque partition, en unités lisibles.
-
-```bash
-df -h
-```
+_L'astuce du jour est publiée en fin d'après-midi._
 
 ---
 
@@ -82,7 +62,7 @@ df -h
 
 | 📚 Notions publiées | 🎯 Progression | 🔥 Série en cours | 🏆 Meilleure série |
 |:---:|:---:|:---:|:---:|
-| **28** | **28 %** | **7 j** | **12 j** |
+| **29** | **29 %** | **8 j** | **12 j** |
 
 </div>
 
@@ -94,16 +74,16 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
-| 1 | 2026-12-21 | 🤖 [Agent intelligent](notions/2026/2026-12-21-agent-intelligent.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Agent_intelligent) |
-| 2 | 2026-12-20 | 🤖 [Réseau neuronal convolutif](notions/2026/2026-12-20-reseau-neuronal-convolutif.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif) |
-| 3 | 2026-12-19 | 🤖 [Vision par ordinateur](notions/2026/2026-12-19-vision-par-ordinateur.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur) |
-| 4 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
-| 5 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
-| 6 | 2026-12-16 | 🤖 [Apprentissage automatique](notions/2026/2026-12-16-apprentissage-automatique.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_automatique) |
-| 7 | 2026-12-15 | 🌐 [Internet des objets](notions/2026/2026-12-15-internet-des-objets.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Internet_des_objets) |
-| 8 | 2026-12-13 | 🌐 [Blockchain](notions/2026/2026-12-13-blockchain.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Blockchain) |
-| 9 | 2026-12-12 | 🏗️ [Architecture logicielle](notions/2026/2026-12-12-architecture-logicielle.md) | Architecture logicielle | [Wikipédia](https://fr.wikipedia.org/wiki/Architecture_logicielle) |
-| 10 | 2026-12-11 | 💻 [Framework](notions/2026/2026-12-11-framework.md) | Développement | [Wikipédia](https://fr.wikipedia.org/wiki/Framework) |
+| 1 | 2026-12-22 | 🗄️ [Science des données](notions/2026/2026-12-22-science-des-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Science_des_donn%C3%A9es) |
+| 2 | 2026-12-21 | 🤖 [Agent intelligent](notions/2026/2026-12-21-agent-intelligent.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Agent_intelligent) |
+| 3 | 2026-12-20 | 🤖 [Réseau neuronal convolutif](notions/2026/2026-12-20-reseau-neuronal-convolutif.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif) |
+| 4 | 2026-12-19 | 🤖 [Vision par ordinateur](notions/2026/2026-12-19-vision-par-ordinateur.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur) |
+| 5 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
+| 6 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
+| 7 | 2026-12-16 | 🤖 [Apprentissage automatique](notions/2026/2026-12-16-apprentissage-automatique.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_automatique) |
+| 8 | 2026-12-15 | 🌐 [Internet des objets](notions/2026/2026-12-15-internet-des-objets.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Internet_des_objets) |
+| 9 | 2026-12-13 | 🌐 [Blockchain](notions/2026/2026-12-13-blockchain.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Blockchain) |
+| 10 | 2026-12-12 | 🏗️ [Architecture logicielle](notions/2026/2026-12-12-architecture-logicielle.md) | Architecture logicielle | [Wikipédia](https://fr.wikipedia.org/wiki/Architecture_logicielle) |
 
 ---
 
@@ -118,7 +98,7 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 | Domaine | Description | Notions |
 |:---|:---|:---:|
 | 🤖 Intelligence artificielle | IA générative, modèles de langage, réseaux de neurones | 10 |
-| 🗄️ Data & Bases de données | SQL, NoSQL, stockage et gestion des données | 4 |
+| 🗄️ Data & Bases de données | SQL, NoSQL, stockage et gestion des données | 5 |
 | ☁️ Cloud & DevOps | Cloud computing, conteneurs, automatisation | 3 |
 | 🔐 Cybersécurité | Protection, chiffrement, authentification | 4 |
 | 💻 Développement | Programmation, API, frameworks, Git | 3 |
@@ -154,6 +134,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 21 décembre 2026 à 23:14 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 22 décembre 2026 à 01:53 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>
