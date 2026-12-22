@@ -68,7 +68,11 @@
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-_L'astuce du jour est publiée en fin d'après-midi._
+**npm** — Liste les dépendances qui ont une version plus récente.
+
+```bash
+npm outdated
+```
 
 ---
 
@@ -150,6 +154,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 22 décembre 2026 à 17:59 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 22 décembre 2026 à 21:39 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>

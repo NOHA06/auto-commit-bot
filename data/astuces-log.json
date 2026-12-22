@@ -41,6 +41,13 @@
       "tool": "Linux",
       "command": "df -h",
       "tip": "Affiche l'espace disque libre de chaque partition, en unités lisibles."
+    },
+    {
+      "date": "2026-12-22",
+      "id": "npm-outdated",
+      "tool": "npm",
+      "command": "npm outdated",
+      "tip": "Liste les dépendances qui ont une version plus récente."
     }
   ]
 }
