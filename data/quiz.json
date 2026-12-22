@@ -77,6 +77,19 @@
         "Generative adversarial network"
       ],
       "answer": 0
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Science_des_données",
+      "question": "Quelle notion correspond à cette définition ?",
+      "definition": "La ████ est un domaine interdisciplinaire qui utilise les mathématiques, les statistiques, le calcul scientifique, les méthodes scientifiques, les process, les algorithmes et les systèmes informatiques automatisés pour extraire et extrapoler des connaissances à partir de grandes quantités de données brutes, structurées ou non.  Elle est souvent associée aux données massives, à l'analyse des données, aux techniques d'apprentissage automatique comme l’apprentissage automatique et l'apprentissage profond.",
+      "options": [
+        "Science des données",
+        "Exploration de données",
+        "Stockage clé-valeur",
+        "MongoDB"
+      ],
+      "answer": 0
     }
   ]
 }

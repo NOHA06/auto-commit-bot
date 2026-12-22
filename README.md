@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/S%C3%A9rie-8%20jours-F97316?style=for-the-badge" alt="Série : 8 jours">
   <img src="https://img.shields.io/badge/Notions-29%2F101-7C3AED?style=for-the-badge" alt="Notions : 29/101">
-  <img src="https://img.shields.io/badge/Quiz-6-00A859?style=for-the-badge" alt="Quiz : 6">
+  <img src="https://img.shields.io/badge/Quiz-7-00A859?style=for-the-badge" alt="Quiz : 7">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
 
@@ -46,7 +46,23 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-_Le quiz du jour est publié vers midi._
+> La ████ est un domaine interdisciplinaire qui utilise les mathématiques, les statistiques, le calcul scientifique, les méthodes scientifiques, les process, les algorithmes et les systèmes informatiques automatisés pour extraire et extrapoler des connaissances à partir de grandes quantités de données brutes, structurées ou non. Elle est souvent associée aux données massives, à l'analyse des données, aux techniques d'apprentissage automatique comme l’apprentissage automatique et l'apprentissage profond.
+
+**Quelle notion correspond à cette définition ?**
+
+- **A.** Science des données
+- **B.** Exploration de données
+- **C.** Stockage clé-valeur
+- **D.** MongoDB
+
+<details>
+<summary>👀 Voir la réponse</summary>
+
+<br>
+
+✅ **A. Science des données**
+
+</details>
 
 ---
 
@@ -134,6 +150,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 22 décembre 2026 à 14:14 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 22 décembre 2026 à 17:59 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>
