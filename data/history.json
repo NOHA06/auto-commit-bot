@@ -290,6 +290,16 @@
       "icon": "🗄️",
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T01:53:54.895Z"
+    },
+    {
+      "topic": "Big_data",
+      "title": "Big data",
+      "extract": "Le big data, les mégadonnées ou les données massives, désignent les ressources d’informations dont les caractéristiques en termes de volume, de vélocité et de variété imposent l’utilisation de technologies et de méthodes analytiques particulières pour créer de la valeur, et qui dépassent en général les capacités d'une seule et unique machine et nécessitent des traitements parallélisés.",
+      "url": "https://fr.wikipedia.org/wiki/Big_data",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T13:57:43.826Z"
     }
   ],
   "skipped": {
