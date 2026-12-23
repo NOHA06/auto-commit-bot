@@ -48,6 +48,13 @@
       "tool": "npm",
       "command": "npm outdated",
       "tip": "Liste les dépendances qui ont une version plus récente."
+    },
+    {
+      "date": "2026-12-23",
+      "id": "git-bisect",
+      "tool": "Git",
+      "command": "git bisect start && git bisect bad && git bisect good v1.0",
+      "tip": "Trouve par dichotomie le commit qui a introduit un bug."
     }
   ]
 }
