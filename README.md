@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/S%C3%A9rie-9%20jours-F97316?style=for-the-badge" alt="Série : 9 jours">
   <img src="https://img.shields.io/badge/Notions-30%2F101-7C3AED?style=for-the-badge" alt="Notions : 30/101">
-  <img src="https://img.shields.io/badge/Quiz-7-00A859?style=for-the-badge" alt="Quiz : 7">
+  <img src="https://img.shields.io/badge/Quiz-8-00A859?style=for-the-badge" alt="Quiz : 8">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
 
@@ -46,7 +46,23 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-_Le quiz du jour est publié vers midi._
+> Le ████, les mégadonnées ou les données massives, désignent les ressources d’informations dont les caractéristiques en termes de volume, de vélocité et de variété imposent l’utilisation de technologies et de méthodes analytiques particulières pour créer de la valeur, et qui dépassent en général les capacités d'une seule et unique machine et nécessitent des traitements parallélisés.
+
+**Quelle notion correspond à cette définition ?**
+
+- **A.** Big data
+- **B.** Structured Query Language
+- **C.** Exploration de données
+- **D.** Base de données vectorielle
+
+<details>
+<summary>👀 Voir la réponse</summary>
+
+<br>
+
+✅ **A. Big data**
+
+</details>
 
 ---
 
@@ -134,6 +150,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 23 décembre 2026 à 13:57 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 23 décembre 2026 à 17:55 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>
