@@ -55,6 +55,13 @@
       "tool": "Git",
       "command": "git bisect start && git bisect bad && git bisect good v1.0",
       "tip": "Trouve par dichotomie le commit qui a introduit un bug."
+    },
+    {
+      "date": "2026-12-24",
+      "id": "node-watch",
+      "tool": "Node.js",
+      "command": "node --watch app.js",
+      "tip": "Relance automatiquement le script à chaque modification, sans nodemon."
     }
   ]
 }
