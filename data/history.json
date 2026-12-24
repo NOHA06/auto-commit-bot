@@ -300,6 +300,16 @@
       "icon": "🗄️",
       "date": "2026-12-23",
       "publishedAt": "2026-12-23T13:57:43.826Z"
+    },
+    {
+      "topic": "Exploration_de_données",
+      "title": "Exploration de données",
+      "extract": "L’exploration de données, connue aussi sous l'expression de fouille de données, forage de données, prospection de données, data mining, ou encore extraction de connaissances à partir de données, a pour objet l’extraction d'un savoir ou d'une connaissance à partir de grandes quantités de données, par des méthodes automatiques ou semi-automatiques.",
+      "url": "https://fr.wikipedia.org/wiki/Exploration_de_donn%C3%A9es",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T14:00:06.133Z"
     }
   ],
   "skipped": {

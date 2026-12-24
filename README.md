@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-23
+  Généré le 2026-12-24
 -->
 
 <div align="center">
@@ -11,8 +11,8 @@
 ### Comprendre une technologie, une notion à la fois.
 
 <p>
-  <img src="https://img.shields.io/badge/S%C3%A9rie-9%20jours-F97316?style=for-the-badge" alt="Série : 9 jours">
-  <img src="https://img.shields.io/badge/Notions-30%2F101-7C3AED?style=for-the-badge" alt="Notions : 30/101">
+  <img src="https://img.shields.io/badge/S%C3%A9rie-10%20jours-F97316?style=for-the-badge" alt="Série : 10 jours">
+  <img src="https://img.shields.io/badge/Notions-31%2F101-7C3AED?style=for-the-badge" alt="Notions : 31/101">
   <img src="https://img.shields.io/badge/Quiz-8-00A859?style=for-the-badge" alt="Quiz : 8">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
@@ -26,17 +26,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>🗄️ Data & Bases de données — Big data</strong></summary>
+<summary><strong>🗄️ Data & Bases de données — Exploration de données</strong></summary>
 
 <br>
 
-> Le big data, les mégadonnées ou les données massives, désignent les ressources d’informations dont les caractéristiques en termes de volume, de vélocité et de variété imposent l’utilisation de technologies et de méthodes analytiques particulières pour créer de la valeur, et qui dépassent en général les capacités d'une seule et unique machine et nécessitent des traitements parallélisés.
+> L’exploration de données, connue aussi sous l'expression de fouille de données, forage de données, prospection de données, data mining, ou encore extraction de connaissances à partir de données, a pour objet l’extraction d'un savoir ou d'une connaissance à partir de grandes quantités de données, par des méthodes automatiques ou semi-automatiques.
 
 <br>
 
 <div align="right">
 
-**📖 [Lire la fiche](notions/2026/2026-12-23-big-data.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/Big_data)**
+**📖 [Lire la fiche](notions/2026/2026-12-24-exploration-de-donnees.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/Exploration_de_donn%C3%A9es)**
 
 </div>
 
@@ -46,33 +46,13 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-> Le ████, les mégadonnées ou les données massives, désignent les ressources d’informations dont les caractéristiques en termes de volume, de vélocité et de variété imposent l’utilisation de technologies et de méthodes analytiques particulières pour créer de la valeur, et qui dépassent en général les capacités d'une seule et unique machine et nécessitent des traitements parallélisés.
-
-**Quelle notion correspond à cette définition ?**
-
-- **A.** Big data
-- **B.** Structured Query Language
-- **C.** Exploration de données
-- **D.** Base de données vectorielle
-
-<details>
-<summary>👀 Voir la réponse</summary>
-
-<br>
-
-✅ **A. Big data**
-
-</details>
+_Le quiz du jour est publié vers midi._
 
 ---
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-**Git** — Trouve par dichotomie le commit qui a introduit un bug.
-
-```bash
-git bisect start && git bisect bad && git bisect good v1.0
-```
+_L'astuce du jour est publiée en fin d'après-midi._
 
 ---
 
@@ -82,7 +62,7 @@ git bisect start && git bisect bad && git bisect good v1.0
 
 | 📚 Notions publiées | 🎯 Progression | 🔥 Série en cours | 🏆 Meilleure série |
 |:---:|:---:|:---:|:---:|
-| **30** | **30 %** | **9 j** | **12 j** |
+| **31** | **31 %** | **10 j** | **12 j** |
 
 </div>
 
@@ -94,16 +74,16 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
-| 1 | 2026-12-23 | 🗄️ [Big data](notions/2026/2026-12-23-big-data.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Big_data) |
-| 2 | 2026-12-22 | 🗄️ [Science des données](notions/2026/2026-12-22-science-des-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Science_des_donn%C3%A9es) |
-| 3 | 2026-12-21 | 🤖 [Agent intelligent](notions/2026/2026-12-21-agent-intelligent.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Agent_intelligent) |
-| 4 | 2026-12-20 | 🤖 [Réseau neuronal convolutif](notions/2026/2026-12-20-reseau-neuronal-convolutif.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif) |
-| 5 | 2026-12-19 | 🤖 [Vision par ordinateur](notions/2026/2026-12-19-vision-par-ordinateur.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur) |
-| 6 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
-| 7 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
-| 8 | 2026-12-16 | 🤖 [Apprentissage automatique](notions/2026/2026-12-16-apprentissage-automatique.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_automatique) |
-| 9 | 2026-12-15 | 🌐 [Internet des objets](notions/2026/2026-12-15-internet-des-objets.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Internet_des_objets) |
-| 10 | 2026-12-13 | 🌐 [Blockchain](notions/2026/2026-12-13-blockchain.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Blockchain) |
+| 1 | 2026-12-24 | 🗄️ [Exploration de données](notions/2026/2026-12-24-exploration-de-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Exploration_de_donn%C3%A9es) |
+| 2 | 2026-12-23 | 🗄️ [Big data](notions/2026/2026-12-23-big-data.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Big_data) |
+| 3 | 2026-12-22 | 🗄️ [Science des données](notions/2026/2026-12-22-science-des-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Science_des_donn%C3%A9es) |
+| 4 | 2026-12-21 | 🤖 [Agent intelligent](notions/2026/2026-12-21-agent-intelligent.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Agent_intelligent) |
+| 5 | 2026-12-20 | 🤖 [Réseau neuronal convolutif](notions/2026/2026-12-20-reseau-neuronal-convolutif.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif) |
+| 6 | 2026-12-19 | 🤖 [Vision par ordinateur](notions/2026/2026-12-19-vision-par-ordinateur.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur) |
+| 7 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
+| 8 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
+| 9 | 2026-12-16 | 🤖 [Apprentissage automatique](notions/2026/2026-12-16-apprentissage-automatique.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_automatique) |
+| 10 | 2026-12-15 | 🌐 [Internet des objets](notions/2026/2026-12-15-internet-des-objets.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Internet_des_objets) |
 
 ---
 
@@ -118,7 +98,7 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 | Domaine | Description | Notions |
 |:---|:---|:---:|
 | 🤖 Intelligence artificielle | IA générative, modèles de langage, réseaux de neurones | 10 |
-| 🗄️ Data & Bases de données | SQL, NoSQL, stockage et gestion des données | 6 |
+| 🗄️ Data & Bases de données | SQL, NoSQL, stockage et gestion des données | 7 |
 | ☁️ Cloud & DevOps | Cloud computing, conteneurs, automatisation | 3 |
 | 🔐 Cybersécurité | Protection, chiffrement, authentification | 4 |
 | 💻 Développement | Programmation, API, frameworks, Git | 3 |
@@ -154,6 +134,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 23 décembre 2026 à 23:52 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 24 décembre 2026 à 14:00 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>
