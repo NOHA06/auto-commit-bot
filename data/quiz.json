@@ -116,6 +116,19 @@
         "Exploration de données"
       ],
       "answer": 3
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Structured_Query_Language",
+      "question": "Quelle notion correspond à cette définition ?",
+      "definition": "SQL est un langage informatique normalisé servant à exploiter des bases de données relationnelles.  La partie langage de manipulation des données de SQL permet de rechercher, d'ajouter, de modifier ou de supprimer des données dans les bases de données relationnelles.",
+      "options": [
+        "Big data",
+        "Redis",
+        "Lac de données",
+        "Structured Query Language"
+      ],
+      "answer": 3
     }
   ]
 }

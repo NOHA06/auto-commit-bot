@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/S%C3%A9rie-11%20jours-F97316?style=for-the-badge" alt="Série : 11 jours">
   <img src="https://img.shields.io/badge/Notions-32%2F101-7C3AED?style=for-the-badge" alt="Notions : 32/101">
-  <img src="https://img.shields.io/badge/Quiz-9-00A859?style=for-the-badge" alt="Quiz : 9">
+  <img src="https://img.shields.io/badge/Quiz-10-00A859?style=for-the-badge" alt="Quiz : 10">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
 
@@ -46,7 +46,23 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-_Le quiz du jour est publié vers midi._
+> SQL est un langage informatique normalisé servant à exploiter des bases de données relationnelles. La partie langage de manipulation des données de SQL permet de rechercher, d'ajouter, de modifier ou de supprimer des données dans les bases de données relationnelles.
+
+**Quelle notion correspond à cette définition ?**
+
+- **A.** Big data
+- **B.** Redis
+- **C.** Lac de données
+- **D.** Structured Query Language
+
+<details>
+<summary>👀 Voir la réponse</summary>
+
+<br>
+
+✅ **D. Structured Query Language**
+
+</details>
 
 ---
 
@@ -134,6 +150,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 25 décembre 2026 à 13:57 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 25 décembre 2026 à 17:49 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>
