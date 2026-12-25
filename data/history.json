@@ -310,6 +310,16 @@
       "icon": "🗄️",
       "date": "2026-12-24",
       "publishedAt": "2026-12-24T14:00:06.133Z"
+    },
+    {
+      "topic": "Structured_Query_Language",
+      "title": "Structured Query Language",
+      "extract": "SQL est un langage informatique normalisé servant à exploiter des bases de données relationnelles. La partie langage de manipulation des données de SQL permet de rechercher, d'ajouter, de modifier ou de supprimer des données dans les bases de données relationnelles.",
+      "url": "https://fr.wikipedia.org/wiki/Structured_Query_Language",
+      "category": "Data & Bases de données",
+      "icon": "🗄️",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T13:57:58.074Z"
     }
   ],
   "skipped": {

@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-24
+  Généré le 2026-12-25
 -->
 
 <div align="center">
@@ -11,8 +11,8 @@
 ### Comprendre une technologie, une notion à la fois.
 
 <p>
-  <img src="https://img.shields.io/badge/S%C3%A9rie-10%20jours-F97316?style=for-the-badge" alt="Série : 10 jours">
-  <img src="https://img.shields.io/badge/Notions-31%2F101-7C3AED?style=for-the-badge" alt="Notions : 31/101">
+  <img src="https://img.shields.io/badge/S%C3%A9rie-11%20jours-F97316?style=for-the-badge" alt="Série : 11 jours">
+  <img src="https://img.shields.io/badge/Notions-32%2F101-7C3AED?style=for-the-badge" alt="Notions : 32/101">
   <img src="https://img.shields.io/badge/Quiz-9-00A859?style=for-the-badge" alt="Quiz : 9">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
@@ -26,17 +26,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>🗄️ Data & Bases de données — Exploration de données</strong></summary>
+<summary><strong>🗄️ Data & Bases de données — Structured Query Language</strong></summary>
 
 <br>
 
-> L’exploration de données, connue aussi sous l'expression de fouille de données, forage de données, prospection de données, data mining, ou encore extraction de connaissances à partir de données, a pour objet l’extraction d'un savoir ou d'une connaissance à partir de grandes quantités de données, par des méthodes automatiques ou semi-automatiques.
+> SQL est un langage informatique normalisé servant à exploiter des bases de données relationnelles. La partie langage de manipulation des données de SQL permet de rechercher, d'ajouter, de modifier ou de supprimer des données dans les bases de données relationnelles.
 
 <br>
 
 <div align="right">
 
-**📖 [Lire la fiche](notions/2026/2026-12-24-exploration-de-donnees.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/Exploration_de_donn%C3%A9es)**
+**📖 [Lire la fiche](notions/2026/2026-12-25-structured-query-language.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/Structured_Query_Language)**
 
 </div>
 
@@ -46,33 +46,13 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-> L’████, connue aussi sous l'expression de fouille de données, forage de données, prospection de données, data mining, ou encore extraction de connaissances à partir de données, a pour objet l’extraction d'un savoir ou d'une connaissance à partir de grandes quantités de données, par des méthodes automatiques ou semi-automatiques.
-
-**Quelle notion correspond à cette définition ?**
-
-- **A.** Base de données relationnelle
-- **B.** Big data
-- **C.** Stockage clé-valeur
-- **D.** Exploration de données
-
-<details>
-<summary>👀 Voir la réponse</summary>
-
-<br>
-
-✅ **D. Exploration de données**
-
-</details>
+_Le quiz du jour est publié vers midi._
 
 ---
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-**Node.js** — Relance automatiquement le script à chaque modification, sans nodemon.
-
-```bash
-node --watch app.js
-```
+_L'astuce du jour est publiée en fin d'après-midi._
 
 ---
 
@@ -82,7 +62,7 @@ node --watch app.js
 
 | 📚 Notions publiées | 🎯 Progression | 🔥 Série en cours | 🏆 Meilleure série |
 |:---:|:---:|:---:|:---:|
-| **31** | **31 %** | **10 j** | **12 j** |
+| **32** | **32 %** | **11 j** | **12 j** |
 
 </div>
 
@@ -94,16 +74,16 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
-| 1 | 2026-12-24 | 🗄️ [Exploration de données](notions/2026/2026-12-24-exploration-de-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Exploration_de_donn%C3%A9es) |
-| 2 | 2026-12-23 | 🗄️ [Big data](notions/2026/2026-12-23-big-data.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Big_data) |
-| 3 | 2026-12-22 | 🗄️ [Science des données](notions/2026/2026-12-22-science-des-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Science_des_donn%C3%A9es) |
-| 4 | 2026-12-21 | 🤖 [Agent intelligent](notions/2026/2026-12-21-agent-intelligent.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Agent_intelligent) |
-| 5 | 2026-12-20 | 🤖 [Réseau neuronal convolutif](notions/2026/2026-12-20-reseau-neuronal-convolutif.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif) |
-| 6 | 2026-12-19 | 🤖 [Vision par ordinateur](notions/2026/2026-12-19-vision-par-ordinateur.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur) |
-| 7 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
-| 8 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
-| 9 | 2026-12-16 | 🤖 [Apprentissage automatique](notions/2026/2026-12-16-apprentissage-automatique.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_automatique) |
-| 10 | 2026-12-15 | 🌐 [Internet des objets](notions/2026/2026-12-15-internet-des-objets.md) | Technologies émergentes | [Wikipédia](https://fr.wikipedia.org/wiki/Internet_des_objets) |
+| 1 | 2026-12-25 | 🗄️ [Structured Query Language](notions/2026/2026-12-25-structured-query-language.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Structured_Query_Language) |
+| 2 | 2026-12-24 | 🗄️ [Exploration de données](notions/2026/2026-12-24-exploration-de-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Exploration_de_donn%C3%A9es) |
+| 3 | 2026-12-23 | 🗄️ [Big data](notions/2026/2026-12-23-big-data.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Big_data) |
+| 4 | 2026-12-22 | 🗄️ [Science des données](notions/2026/2026-12-22-science-des-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Science_des_donn%C3%A9es) |
+| 5 | 2026-12-21 | 🤖 [Agent intelligent](notions/2026/2026-12-21-agent-intelligent.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Agent_intelligent) |
+| 6 | 2026-12-20 | 🤖 [Réseau neuronal convolutif](notions/2026/2026-12-20-reseau-neuronal-convolutif.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif) |
+| 7 | 2026-12-19 | 🤖 [Vision par ordinateur](notions/2026/2026-12-19-vision-par-ordinateur.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur) |
+| 8 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
+| 9 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
+| 10 | 2026-12-16 | 🤖 [Apprentissage automatique](notions/2026/2026-12-16-apprentissage-automatique.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_automatique) |
 
 ---
 
@@ -118,7 +98,7 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 | Domaine | Description | Notions |
 |:---|:---|:---:|
 | 🤖 Intelligence artificielle | IA générative, modèles de langage, réseaux de neurones | 10 |
-| 🗄️ Data & Bases de données | SQL, NoSQL, stockage et gestion des données | 7 |
+| 🗄️ Data & Bases de données | SQL, NoSQL, stockage et gestion des données | 8 |
 | ☁️ Cloud & DevOps | Cloud computing, conteneurs, automatisation | 3 |
 | 🔐 Cybersécurité | Protection, chiffrement, authentification | 4 |
 | 💻 Développement | Programmation, API, frameworks, Git | 3 |
@@ -154,6 +134,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 24 décembre 2026 à 23:48 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 25 décembre 2026 à 13:57 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>
