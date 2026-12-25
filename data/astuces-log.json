@@ -62,6 +62,13 @@
       "tool": "Node.js",
       "command": "node --watch app.js",
       "tip": "Relance automatiquement le script à chaque modification, sans nodemon."
+    },
+    {
+      "date": "2026-12-25",
+      "id": "ssh-keygen",
+      "tool": "SSH",
+      "command": "ssh-keygen -t ed25519 -C \"toi@example.com\"",
+      "tip": "Génère une clé SSH moderne, par exemple pour GitHub."
     }
   ]
 }
