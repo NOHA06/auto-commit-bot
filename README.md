@@ -68,7 +68,11 @@
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-_L'astuce du jour est publiée en fin d'après-midi._
+**Linux** — Affiche la taille de chaque élément du dossier, du plus petit au plus gros.
+
+```bash
+du -sh * | sort -h
+```
 
 ---
 
@@ -150,6 +154,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 26 décembre 2026 à 16:52 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 26 décembre 2026 à 20:23 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>

@@ -69,6 +69,13 @@
       "tool": "SSH",
       "command": "ssh-keygen -t ed25519 -C \"toi@example.com\"",
       "tip": "Génère une clé SSH moderne, par exemple pour GitHub."
+    },
+    {
+      "date": "2026-12-26",
+      "id": "linux-du",
+      "tool": "Linux",
+      "command": "du -sh * | sort -h",
+      "tip": "Affiche la taille de chaque élément du dossier, du plus petit au plus gros."
     }
   ]
 }
