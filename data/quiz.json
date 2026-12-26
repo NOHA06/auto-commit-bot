@@ -129,6 +129,19 @@
         "Structured Query Language"
       ],
       "answer": 3
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "PostgreSQL",
+      "question": "Quelle notion correspond à cette définition ?",
+      "definition": "████, aussi connu sous le nom de Postgres, est un système de gestion de base de données relationnelle et objet (SGBDRO).  C'est un outil libre disponible selon les termes d'une licence de type BSD mettant l’accent sur l’extensibilité et la conformité avec SQL.",
+      "options": [
+        "Lac de données",
+        "PostgreSQL",
+        "Big data",
+        "NoSQL"
+      ],
+      "answer": 1
     }
   ]
 }

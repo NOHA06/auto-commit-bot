@@ -13,7 +13,7 @@
 <p>
   <img src="https://img.shields.io/badge/S%C3%A9rie-12%20jours-F97316?style=for-the-badge" alt="Série : 12 jours">
   <img src="https://img.shields.io/badge/Notions-33%2F101-7C3AED?style=for-the-badge" alt="Notions : 33/101">
-  <img src="https://img.shields.io/badge/Quiz-10-00A859?style=for-the-badge" alt="Quiz : 10">
+  <img src="https://img.shields.io/badge/Quiz-11-00A859?style=for-the-badge" alt="Quiz : 11">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
 
@@ -46,7 +46,23 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-_Le quiz du jour est publié vers midi._
+> ████, aussi connu sous le nom de Postgres, est un système de gestion de base de données relationnelle et objet (SGBDRO). C'est un outil libre disponible selon les termes d'une licence de type BSD mettant l’accent sur l’extensibilité et la conformité avec SQL.
+
+**Quelle notion correspond à cette définition ?**
+
+- **A.** Lac de données
+- **B.** PostgreSQL
+- **C.** Big data
+- **D.** NoSQL
+
+<details>
+<summary>👀 Voir la réponse</summary>
+
+<br>
+
+✅ **B. PostgreSQL**
+
+</details>
 
 ---
 
@@ -134,6 +150,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 26 décembre 2026 à 13:19 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 26 décembre 2026 à 16:52 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>
