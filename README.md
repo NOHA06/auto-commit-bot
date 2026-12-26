@@ -1,7 +1,7 @@
 <!--
   Dictionnaire Tech du Jour
   Projet automatisé - NOHA06
-  Généré le 2026-12-25
+  Généré le 2026-12-26
 -->
 
 <div align="center">
@@ -11,8 +11,8 @@
 ### Comprendre une technologie, une notion à la fois.
 
 <p>
-  <img src="https://img.shields.io/badge/S%C3%A9rie-11%20jours-F97316?style=for-the-badge" alt="Série : 11 jours">
-  <img src="https://img.shields.io/badge/Notions-32%2F101-7C3AED?style=for-the-badge" alt="Notions : 32/101">
+  <img src="https://img.shields.io/badge/S%C3%A9rie-12%20jours-F97316?style=for-the-badge" alt="Série : 12 jours">
+  <img src="https://img.shields.io/badge/Notions-33%2F101-7C3AED?style=for-the-badge" alt="Notions : 33/101">
   <img src="https://img.shields.io/badge/Quiz-10-00A859?style=for-the-badge" alt="Quiz : 10">
   <img src="https://img.shields.io/badge/Powered%20by-NOHA06-2A7DE1?style=for-the-badge" alt="Powered by : NOHA06">
 </p>
@@ -26,17 +26,17 @@
 ## 💡 LA NOTION DU JOUR
 
 <details open>
-<summary><strong>🗄️ Data & Bases de données — Structured Query Language</strong></summary>
+<summary><strong>🗄️ Data & Bases de données — PostgreSQL</strong></summary>
 
 <br>
 
-> SQL est un langage informatique normalisé servant à exploiter des bases de données relationnelles. La partie langage de manipulation des données de SQL permet de rechercher, d'ajouter, de modifier ou de supprimer des données dans les bases de données relationnelles.
+> PostgreSQL, aussi connu sous le nom de Postgres, est un système de gestion de base de données relationnelle et objet (SGBDRO). C'est un outil libre disponible selon les termes d'une licence de type BSD mettant l’accent sur l’extensibilité et la conformité avec SQL. Il prend en charge les transactions avec les propriétés ACID et offre des fonctionnalités avancées telles que les vues automatiquement mises à jour, les vues matérialisées, les déclencheurs, les clés étrangères et les procédures stockées. PostgreSQL est compatible avec les principaux systèmes d’exploitation, notamment Windows, Linux, macOS, FreeBSD et OpenBSD. Il peut gérer une grande variété de charges de travail, allant des bases de données sur une seule machine aux entrepôts de données, aux data lakes et aux services web avec de nombreux utilisateurs simultanés.
 
 <br>
 
 <div align="right">
 
-**📖 [Lire la fiche](notions/2026/2026-12-25-structured-query-language.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/Structured_Query_Language)**
+**📖 [Lire la fiche](notions/2026/2026-12-26-postgresql.md) · [Source Wikipédia](https://fr.wikipedia.org/wiki/PostgreSQL)**
 
 </div>
 
@@ -46,33 +46,13 @@
 
 ## 🧠 LE QUIZ DU JOUR
 
-> SQL est un langage informatique normalisé servant à exploiter des bases de données relationnelles. La partie langage de manipulation des données de SQL permet de rechercher, d'ajouter, de modifier ou de supprimer des données dans les bases de données relationnelles.
-
-**Quelle notion correspond à cette définition ?**
-
-- **A.** Big data
-- **B.** Redis
-- **C.** Lac de données
-- **D.** Structured Query Language
-
-<details>
-<summary>👀 Voir la réponse</summary>
-
-<br>
-
-✅ **D. Structured Query Language**
-
-</details>
+_Le quiz du jour est publié vers midi._
 
 ---
 
 ## 🛠️ L'ASTUCE DU JOUR
 
-**SSH** — Génère une clé SSH moderne, par exemple pour GitHub.
-
-```bash
-ssh-keygen -t ed25519 -C "toi@example.com"
-```
+_L'astuce du jour est publiée en fin d'après-midi._
 
 ---
 
@@ -82,7 +62,7 @@ ssh-keygen -t ed25519 -C "toi@example.com"
 
 | 📚 Notions publiées | 🎯 Progression | 🔥 Série en cours | 🏆 Meilleure série |
 |:---:|:---:|:---:|:---:|
-| **32** | **32 %** | **11 j** | **12 j** |
+| **33** | **33 %** | **12 j** | **12 j** |
 
 </div>
 
@@ -94,16 +74,16 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 | # | Date | Notion | Catégorie | Source |
 |:---:|:---:|:---|:---|:---:|
-| 1 | 2026-12-25 | 🗄️ [Structured Query Language](notions/2026/2026-12-25-structured-query-language.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Structured_Query_Language) |
-| 2 | 2026-12-24 | 🗄️ [Exploration de données](notions/2026/2026-12-24-exploration-de-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Exploration_de_donn%C3%A9es) |
-| 3 | 2026-12-23 | 🗄️ [Big data](notions/2026/2026-12-23-big-data.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Big_data) |
-| 4 | 2026-12-22 | 🗄️ [Science des données](notions/2026/2026-12-22-science-des-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Science_des_donn%C3%A9es) |
-| 5 | 2026-12-21 | 🤖 [Agent intelligent](notions/2026/2026-12-21-agent-intelligent.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Agent_intelligent) |
-| 6 | 2026-12-20 | 🤖 [Réseau neuronal convolutif](notions/2026/2026-12-20-reseau-neuronal-convolutif.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif) |
-| 7 | 2026-12-19 | 🤖 [Vision par ordinateur](notions/2026/2026-12-19-vision-par-ordinateur.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur) |
-| 8 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
-| 9 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
-| 10 | 2026-12-16 | 🤖 [Apprentissage automatique](notions/2026/2026-12-16-apprentissage-automatique.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_automatique) |
+| 1 | 2026-12-26 | 🗄️ [PostgreSQL](notions/2026/2026-12-26-postgresql.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/PostgreSQL) |
+| 2 | 2026-12-25 | 🗄️ [Structured Query Language](notions/2026/2026-12-25-structured-query-language.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Structured_Query_Language) |
+| 3 | 2026-12-24 | 🗄️ [Exploration de données](notions/2026/2026-12-24-exploration-de-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Exploration_de_donn%C3%A9es) |
+| 4 | 2026-12-23 | 🗄️ [Big data](notions/2026/2026-12-23-big-data.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Big_data) |
+| 5 | 2026-12-22 | 🗄️ [Science des données](notions/2026/2026-12-22-science-des-donnees.md) | Data & Bases de données | [Wikipédia](https://fr.wikipedia.org/wiki/Science_des_donn%C3%A9es) |
+| 6 | 2026-12-21 | 🤖 [Agent intelligent](notions/2026/2026-12-21-agent-intelligent.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Agent_intelligent) |
+| 7 | 2026-12-20 | 🤖 [Réseau neuronal convolutif](notions/2026/2026-12-20-reseau-neuronal-convolutif.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif) |
+| 8 | 2026-12-19 | 🤖 [Vision par ordinateur](notions/2026/2026-12-19-vision-par-ordinateur.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Vision_par_ordinateur) |
+| 9 | 2026-12-18 | 🤖 [Traitement automatique des langues](notions/2026/2026-12-18-traitement-automatique-des-langues.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues) |
+| 10 | 2026-12-17 | 🤖 [Apprentissage profond](notions/2026/2026-12-17-apprentissage-profond.md) | Intelligence artificielle | [Wikipédia](https://fr.wikipedia.org/wiki/Apprentissage_profond) |
 
 ---
 
@@ -118,7 +98,7 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 | Domaine | Description | Notions |
 |:---|:---|:---:|
 | 🤖 Intelligence artificielle | IA générative, modèles de langage, réseaux de neurones | 10 |
-| 🗄️ Data & Bases de données | SQL, NoSQL, stockage et gestion des données | 8 |
+| 🗄️ Data & Bases de données | SQL, NoSQL, stockage et gestion des données | 9 |
 | ☁️ Cloud & DevOps | Cloud computing, conteneurs, automatisation | 3 |
 | 🔐 Cybersécurité | Protection, chiffrement, authentification | 4 |
 | 💻 Développement | Programmation, API, frameworks, Git | 3 |
@@ -154,6 +134,6 @@ Les dix dernières notions. 👉 **[Voir toutes les notions par catégorie](noti
 
 Développé avec curiosité par **[NOHA06](https://github.com/NOHA06)** 👩🏾‍💻
 
-<sub>Dernière synchronisation : 25 décembre 2026 à 23:34 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
+<sub>Dernière synchronisation : 26 décembre 2026 à 13:19 (heure d'Abidjan) · Définitions issues de Wikipédia (CC BY-SA 4.0)</sub>
 
 </div>

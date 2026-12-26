@@ -2,7 +2,7 @@
 
 Toutes les notions publiées, classées par catégorie.
 
-**32** notions sur **101** au catalogue.
+**33** notions sur **101** au catalogue.
 
 ## 🤖 Intelligence artificielle (10)
 
@@ -17,7 +17,7 @@ Toutes les notions publiées, classées par catégorie.
 - [Traitement automatique des langues](2026/2026-12-18-traitement-automatique-des-langues.md) — <sub>2026-12-18</sub>
 - [Vision par ordinateur](2026/2026-12-19-vision-par-ordinateur.md) — <sub>2026-12-19</sub>
 
-## 🗄️ Data & Bases de données (8)
+## 🗄️ Data & Bases de données (9)
 
 - [Base de données relationnelle](2026/2026-12-02-base-de-donnees-relationnelle.md) — <sub>2026-12-02</sub>
 - [Base de données vectorielle](2026/2026-11-24-base-de-donnees-vectorielle.md) — <sub>2026-11-24</sub>
@@ -25,6 +25,7 @@ Toutes les notions publiées, classées par catégorie.
 - [Exploration de données](2026/2026-12-24-exploration-de-donnees.md) — <sub>2026-12-24</sub>
 - [Lac de données](2026/2026-12-03-lac-de-donnees.md) — <sub>2026-12-03</sub>
 - [NoSQL](2026/2026-11-30-nosql.md) — <sub>2026-11-30</sub>
+- [PostgreSQL](2026/2026-12-26-postgresql.md) — <sub>2026-12-26</sub>
 - [Science des données](2026/2026-12-22-science-des-donnees.md) — <sub>2026-12-22</sub>
 - [Structured Query Language](2026/2026-12-25-structured-query-language.md) — <sub>2026-12-25</sub>
 
